@@ -1,54 +1,169 @@
-<mvc:View controllerName="bookstore.controller.View1"
+<mvc:View
+    controllerName="bookstore.controller.View1"
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m"
     xmlns:smartTable="sap.ui.comp.smarttable"
-    xmlns:smartFilterBar="sap.ui.comp.smartfilterbar">
-    <Page id="page" title="{i18n>title}">
-      <content>
-              <Table
-                id="booksTable"
-                items="{
-                    path: '/Books'
-                }"
-                growing="true"
-                growingScrollToLoad="true">
+    xmlns:smartFilterBar="sap.ui.comp.smartfilterbar"
+    xmlns:core="sap.ui.core">
 
-                <columns>
-                    <Column>
-                        <Text text="Title"/>
-                    </Column>
-                    <Column>
-                        <Text text="ISBN"/>
-                    </Column>
-                    <Column>
-                        <Text text="Publisher"/>
-                    </Column>
-                    <Column>
-                        <Text text="Year"/>
-                    </Column>
-                    <Column>
-                        <Text text="Language"/>
-                    </Column>
-                    <Column>
-                        <Text text="Price (€)"/>
-                    </Column>
-                </columns>
+    <Page title="{i18n>booksPageTitle}">
+        <content>
+            <smartFilterBar:SmartFilterBar
+                id="booksSmartFilterBar"
+                entitySet="Books"
+                persistencyKey="BooksSmartFilterBar">
 
-                <items>
-                    <ColumnListItem>
-                        <cells>
-                            <Text text="{Title}"/>
-                            <Text text="{ISBN}"/>
-                            <Text text="{Publisher}"/>
-                            <Text text="{PublicationYear}"/>
-                            <Text text="{Language}"/>
-                            <Text text="{RecommendedRetailPriceEUR}"/>
-                        </cells>
-                    </ColumnListItem>
-                </items>
+                <smartFilterBar:controlConfiguration>
 
-            </Table>
+                    <smartFilterBar:ControlConfiguration
+                        key="ISBN"
+                        label="{i18n>isbn}"
+                        visible="true"
+                        visibleInAdvancedArea="false" />
+
+                    <smartFilterBar:ControlConfiguration
+                        key="Title"
+                        label="{i18n>title}"
+                        visible="true"
+                        visibleInAdvancedArea="false" />
+
+                    <smartFilterBar:ControlConfiguration
+                        key="Publisher"
+                        label="{i18n>publisher}"
+                        visible="true"
+                        visibleInAdvancedArea="false" />
+
+                    <smartFilterBar:ControlConfiguration
+                        key="PublicationYear"
+                        label="{i18n>publicationYear}"
+                        visible="true"
+                        visibleInAdvancedArea="true" />
+
+                    <smartFilterBar:ControlConfiguration
+                        key="Language"
+                        label="{i18n>language}"
+                        visible="true"
+                        visibleInAdvancedArea="true" />
+
+                    <smartFilterBar:ControlConfiguration
+                        key="Pages"
+                        label="{i18n>pages}"
+                        visible="true"
+                        visibleInAdvancedArea="true" />
+
+                    <smartFilterBar:ControlConfiguration
+                        key="RecommendedRetailPriceEUR"
+                        label="{i18n>price}"
+                        visible="true"
+                        visibleInAdvancedArea="true" />
+                </smartFilterBar:controlConfiguration>
+            </smartFilterBar:SmartFilterBar>
+
+            <smartTable:SmartTable
+                id="booksSmartTable"
+                entitySet="Books"
+                smartFilterId="booksSmartFilterBar"
+                tableType="ResponsiveTable"
+                useVariantManagement="false"
+                useTablePersonalisation="true"
+                showRowCount="true"
+                enableAutoBinding="true"
+                header="{i18n>booksTableHeader}"
+                persistencyKey="BooksSmartTable"
+                class="sapUiResponsiveContentPadding">
+
+                <Table growing="true" growingScrollToLoad="true">
+                    <columns>
+    
+                        <Column>
+                            <customData>
+                                <core:CustomData
+                                    key="p13nData"
+                                    value='\{"columnKey":"ISBN","leadingProperty":"ISBN","sortProperty":"ISBN","filterProperty":"ISBN","type":"string"\}' />
+                            </customData>
+                            <Text text="{i18n>isbn}" />
+                        </Column>
+
+                        <Column>
+                            <customData>
+                                <core:CustomData
+                                    key="p13nData"
+                                    value='\{"columnKey":"Title","leadingProperty":"Title","sortProperty":"Title","filterProperty":"Title","type":"string"\}' />
+                            </customData>
+                            <Text text="{i18n>title}" />
+                        </Column>
+
+                        <Column>
+                            <customData>
+                                <core:CustomData
+                                    key="p13nData"
+                                    value='\{"columnKey":"Subtitle","leadingProperty":"Subtitle","sortProperty":"Subtitle","filterProperty":"Subtitle","type":"string"\}' />
+                            </customData>
+                            <Text text="{i18n>subtitle}" />
+                        </Column>
+
+                        <Column>
+                            <customData>
+                                <core:CustomData
+                                    key="p13nData"
+                                    value='\{"columnKey":"Publisher","leadingProperty":"Publisher","sortProperty":"Publisher","filterProperty":"Publisher","type":"string"\}' />
+                            </customData>
+                            <Text text="{i18n>publisher}" />
+                        </Column>
+
+                        <Column>
+                            <customData>
+                                <core:CustomData
+                                    key="p13nData"
+                                    value='\{"columnKey":"PublicationYear","leadingProperty":"PublicationYear","sortProperty":"PublicationYear","filterProperty":"PublicationYear","type":"numeric"\}' />
+                            </customData>
+                            <Text text="{i18n>publicationYear}" />
+                        </Column>
+
+                        <Column>
+                            <customData>
+                                <core:CustomData
+                                    key="p13nData"
+                                    value='\{"columnKey":"Language","leadingProperty":"Language","sortProperty":"Language","filterProperty":"Language","type":"string"\}' />
+                            </customData>
+                            <Text text="{i18n>language}" />
+                        </Column>
+
+                        <Column>
+                            <customData>
+                                <core:CustomData
+                                    key="p13nData"
+                                    value='\{"columnKey":"Pages","leadingProperty":"Pages","sortProperty":"Pages","filterProperty":"Pages","type":"numeric"\}' />
+                            </customData>
+                            <Text text="{i18n>pages}" />
+                        </Column>
+
+                        <Column hAlign="End">
+                            <customData>
+                                <core:CustomData
+                                    key="p13nData"
+                                    value='\{"columnKey":"RecommendedRetailPriceEUR","leadingProperty":"RecommendedRetailPriceEUR","sortProperty":"RecommendedRetailPriceEUR","filterProperty":"RecommendedRetailPriceEUR","type":"numeric"\}' />
+                            </customData>
+                            <Text text="{i18n>price}" />
+                        </Column>
+                    </columns>
+
+                    <items>
+                        <ColumnListItem>
+                            <cells>
+                                <Text text="{ISBN}" />
+                                <Text text="{Title}" />
+                                <Text text="{Subtitle}" />
+                                <Text text="{Publisher}" />
+                                <Text text="{PublicationYear}" />
+                                <Text text="{Language}" />
+                                <Text text="{Pages}" />
+                                <ObjectNumber number="{RecommendedRetailPriceEUR}" unit="EUR" />
+                            </cells>
+                        </ColumnListItem>
+                    </items>
+                </Table>
+            </smartTable:SmartTable>
         </content>
-      
     </Page>
 </mvc:View>

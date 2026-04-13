@@ -24,16 +24,16 @@ sap.ui.define([
             this.getRouter().initialize();
 
             //set mock server
-              const oMockServer = new MockServer({
-                rootUri: "/odata/v2/bookstore/"
-                });
+            const oMockServer = new MockServer({
+            rootUri: "/odata/v2/bookstore/"
+            });
 
-                oMockServer.simulate("localService/metadata.xml", {
-                    sMockdataBaseUrl: "localService/mockdata",
-                    bGenerateMissingMockData: true
-                });
+            oMockServer.simulate("localService/metadata.xml", {
+                sMockdataBaseUrl: "localService/mockdata",
+                bGenerateMissingMockData: true
+            });
 
-                oMockServer.start();
+            oMockServer.start();
         }
     });
 });

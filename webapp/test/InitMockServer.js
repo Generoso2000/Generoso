@@ -1,5 +1,5 @@
 sap.ui.define([
-	"project4/localService/mockServer"
+	"bookstore/localService/mockServer"
 ], function (mockserver) {
 	"use strict";
     debugger
