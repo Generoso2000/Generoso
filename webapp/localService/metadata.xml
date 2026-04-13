@@ -24,7 +24,7 @@
                 <Property Name="Title" Type="Edm.String" Nullable="false" MaxLength="255" />
                 <Property Name="Subtitle" Type="Edm.String" Nullable="true" MaxLength="255" />
                 <Property Name="Publisher" Type="Edm.String" Nullable="false" MaxLength="255" />
-                <Property Name="PublicationYear" Type="Edm.Int32" Nullable="false" />
+                <Property Name="PublicationYear" Type="Edm.DateTime" sap:display-format="Date" Nullable="false" />
                 <Property Name="Language" Type="Edm.String" Nullable="false" MaxLength="50" />
                 <Property Name="Pages" Type="Edm.Int32" Nullable="false" />
                 <Property Name="RecommendedRetailPriceEUR" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="2" />

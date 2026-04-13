@@ -4,7 +4,8 @@
     xmlns="sap.m"
     xmlns:smartTable="sap.ui.comp.smarttable"
     xmlns:smartFilterBar="sap.ui.comp.smartfilterbar"
-    xmlns:core="sap.ui.core">
+    xmlns:core="sap.ui.core"
+    xmlns:unified="sap.ui.unified">
 
     <Page title="{i18n>booksPageTitle}">
         <content>
@@ -37,7 +38,14 @@
                         key="PublicationYear"
                         label="{i18n>publicationYear}"
                         visible="true"
-                        visibleInAdvancedArea="true" />
+                        visibleInAdvancedArea="true" >
+                        <smartFilterBar:customControl>
+                            <DatePicker
+                                displayFormat="yyyy"
+                                valueFormat="yyyy"
+                                width="100%" />
+                        </smartFilterBar:customControl>
+                    </smartFilterBar:ControlConfiguration>
 
                     <smartFilterBar:ControlConfiguration
                         key="Language"
@@ -155,7 +163,8 @@
                                 <Text text="{Title}" />
                                 <Text text="{Subtitle}" />
                                 <Text text="{Publisher}" />
-                                <Text text="{PublicationYear}" />
+                                <Text text="{PublicationYear}"/>
+                                    
                                 <Text text="{Language}" />
                                 <Text text="{Pages}" />
                                 <ObjectNumber number="{RecommendedRetailPriceEUR}" unit="EUR" />
