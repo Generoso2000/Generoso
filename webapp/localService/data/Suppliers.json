@@ -1,0 +1,752 @@
+[
+  {
+    "SupplierID": "5b0f9fda-fb33-461d-971a-124cf6066fd9",
+    "Name": "Lighthouse Distributors SARL",
+    "ContactName": "Jack Brown",
+    "Phone": "+44 627 890 791",
+    "Email": "sales715@lighthousedistributorssarl.com",
+    "Address": {
+      "Street": "171 London Rd",
+      "City": "Cambridge",
+      "PostalCode": "48574",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 20,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "90540ca9-e623-4d18-bcbd-eb3560470591",
+    "Name": "Pioneer Imports SARL",
+    "ContactName": "William Evans",
+    "Phone": "+44 323 571 490",
+    "Email": "sales576@pioneerimportssarl.com",
+    "Address": {
+      "Street": "200 London Rd",
+      "City": "Oxford",
+      "PostalCode": "36285",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 8,
+    "MinOrderQty": 20
+  },
+  {
+    "SupplierID": "31e8791b-a3ee-42d5-af4b-a2835dce1e14",
+    "Name": "Pioneer Imports GmbH",
+    "ContactName": "Amelia Green",
+    "Phone": "+44 403 390 132",
+    "Email": "sales577@pioneerimportsgmbh.com",
+    "Address": {
+      "Street": "25 London Rd",
+      "City": "Cambridge",
+      "PostalCode": "16462",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 5,
+    "MinOrderQty": 25
+  },
+  {
+    "SupplierID": "4496a39d-291f-44cd-a7c7-6e6a0d80cbe3",
+    "Name": "Harbour Books BV",
+    "ContactName": "Isla Walker",
+    "Phone": "+44 709 751 323",
+    "Email": "sales981@harbourbooksbv.com",
+    "Address": {
+      "Street": "37 Green Lane",
+      "City": "Liverpool",
+      "PostalCode": "13977",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 5,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "8190204e-3457-4fce-95a8-6c8412df0d2f",
+    "Name": "Lighthouse Distributors BV",
+    "ContactName": "Oliver Williams",
+    "Phone": "+44 455 454 635",
+    "Email": "sales904@lighthousedistributorsbv.com",
+    "Address": {
+      "Street": "73 London Rd",
+      "City": "Liverpool",
+      "PostalCode": "27145",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 14,
+    "MinOrderQty": 20
+  },
+  {
+    "SupplierID": "59846bef-3d56-41bf-945d-df25c76ce48e",
+    "Name": "Bridgewater Supplies Co",
+    "ContactName": "Ella Robinson",
+    "Phone": "+44 607 770 160",
+    "Email": "sales250@bridgewatersuppliesco.com",
+    "Address": {
+      "Street": "23 Green Lane",
+      "City": "Leeds",
+      "PostalCode": "90724",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 11,
+    "MinOrderQty": 20
+  },
+  {
+    "SupplierID": "39e62289-dddb-435f-9ae1-3d864fad6a6a",
+    "Name": "Pioneer Imports BV",
+    "ContactName": "Charlie Jones",
+    "Phone": "+44 413 746 756",
+    "Email": "sales688@pioneerimportsbv.com",
+    "Address": {
+      "Street": "14 High St",
+      "City": "Leeds",
+      "PostalCode": "64858",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 20,
+    "MinOrderQty": 25
+  },
+  {
+    "SupplierID": "c0863dfc-fac4-4204-b75f-c4868b04063b",
+    "Name": "Harbour Books Co",
+    "ContactName": "Jack Davies",
+    "Phone": "+44 214 207 777",
+    "Email": "sales276@harbourbooksco.com",
+    "Address": {
+      "Street": "104 Victoria Rd",
+      "City": "London",
+      "PostalCode": "73494",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 10,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "d33c7a97-5da8-4b9a-ac80-a532e6061d28",
+    "Name": "Atlas Wholesales GmbH",
+    "ContactName": "George Taylor",
+    "Phone": "+44 036 843 890",
+    "Email": "sales654@atlaswholesalesgmbh.com",
+    "Address": {
+      "Street": "200 Station Rd",
+      "City": "London",
+      "PostalCode": "44621",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 7,
+    "MinOrderQty": 20
+  },
+  {
+    "SupplierID": "7a43b1ac-4539-49f1-bc62-02c98e776200",
+    "Name": "Bridgewater Supplies Co",
+    "ContactName": "Evie Brown",
+    "Phone": "+44 838 539 291",
+    "Email": "sales70@bridgewatersuppliesco.com",
+    "Address": {
+      "Street": "98 Station Rd",
+      "City": "Oxford",
+      "PostalCode": "20649",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 16,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "1caa2548-6601-41e8-a8a6-64fdbf56ef17",
+    "Name": "Pioneer Imports GmbH",
+    "ContactName": "Jack Green",
+    "Phone": "+44 856 899 188",
+    "Email": "sales117@pioneerimportsgmbh.com",
+    "Address": {
+      "Street": "48 Church St",
+      "City": "Birmingham",
+      "PostalCode": "82063",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 3,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "9f786f6b-d855-42da-a75d-17c610abffc3",
+    "Name": "Bridgewater Supplies Co",
+    "ContactName": "William Taylor",
+    "Phone": "+44 272 965 750",
+    "Email": "sales199@bridgewatersuppliesco.com",
+    "Address": {
+      "Street": "168 London Rd",
+      "City": "Brighton",
+      "PostalCode": "25759",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 21,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "86b004d5-da10-4f13-a4c6-1801dff7d152",
+    "Name": "Harbour Books Ltd",
+    "ContactName": "Oscar Patel",
+    "Phone": "+44 105 687 279",
+    "Email": "sales785@harbourbooksltd.com",
+    "Address": {
+      "Street": "54 High St",
+      "City": "Manchester",
+      "PostalCode": "23025",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 12,
+    "MinOrderQty": 20
+  },
+  {
+    "SupplierID": "73804acf-a3f9-4f4b-8463-f0ddc4586763",
+    "Name": "Bridgewater Supplies GmbH",
+    "ContactName": "Noah Patel",
+    "Phone": "+44 967 126 909",
+    "Email": "sales620@bridgewatersuppliesgmbh.com",
+    "Address": {
+      "Street": "3 Green Lane",
+      "City": "Oxford",
+      "PostalCode": "43177",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 6,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "e0978dfe-8a02-492b-9358-9fd0ced1bf0a",
+    "Name": "Meridian Trade GmbH",
+    "ContactName": "Oliver Green",
+    "Phone": "+44 672 935 336",
+    "Email": "sales355@meridiantradegmbh.com",
+    "Address": {
+      "Street": "45 Victoria Rd",
+      "City": "Manchester",
+      "PostalCode": "69577",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 11,
+    "MinOrderQty": 20
+  },
+  {
+    "SupplierID": "5fc5339d-0841-4c5c-a0d9-52dd361f7db0",
+    "Name": "Pioneer Imports Ltd",
+    "ContactName": "Poppy White",
+    "Phone": "+44 805 111 820",
+    "Email": "sales463@pioneerimportsltd.com",
+    "Address": {
+      "Street": "5 Station Rd",
+      "City": "Liverpool",
+      "PostalCode": "42316",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 21,
+    "MinOrderQty": 20
+  },
+  {
+    "SupplierID": "91be281a-99ee-451f-acc7-d1219913aae7",
+    "Name": "Bridgewater Supplies Co",
+    "ContactName": "Olivia Williams",
+    "Phone": "+44 937 876 699",
+    "Email": "sales762@bridgewatersuppliesco.com",
+    "Address": {
+      "Street": "97 Manor Rd",
+      "City": "Bristol",
+      "PostalCode": "31649",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 2,
+    "MinOrderQty": 25
+  },
+  {
+    "SupplierID": "1f8e947f-13df-4ab5-a082-c6eb34212112",
+    "Name": "Atlas Wholesales SARL",
+    "ContactName": "Noah Williams",
+    "Phone": "+44 112 758 380",
+    "Email": "sales915@atlaswholesalessarl.com",
+    "Address": {
+      "Street": "146 Victoria Rd",
+      "City": "Bristol",
+      "PostalCode": "73366",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 9,
+    "MinOrderQty": 25
+  },
+  {
+    "SupplierID": "8b5b693c-2de5-44e0-8038-d3743f077ff1",
+    "Name": "Oakridge Books Ltd Co",
+    "ContactName": "Oscar Davies",
+    "Phone": "+44 481 060 627",
+    "Email": "sales302@oakridgebooksltdco.com",
+    "Address": {
+      "Street": "103 Park Ave",
+      "City": "Bristol",
+      "PostalCode": "34873",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 8,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "2ad2c84d-1c05-4b3e-bb55-1ec96bcb31c1",
+    "Name": "Meridian Trade Co",
+    "ContactName": "Jacob Thompson",
+    "Phone": "+44 837 224 442",
+    "Email": "sales801@meridiantradeco.com",
+    "Address": {
+      "Street": "69 London Rd",
+      "City": "Brighton",
+      "PostalCode": "98255",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 21,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "d7537c44-242d-4c7f-8d2f-96609335986f",
+    "Name": "Meridian Trade Ltd",
+    "ContactName": "Jack White",
+    "Phone": "+44 001 075 615",
+    "Email": "sales888@meridiantradeltd.com",
+    "Address": {
+      "Street": "24 Park Ave",
+      "City": "London",
+      "PostalCode": "41393",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 13,
+    "MinOrderQty": 25
+  },
+  {
+    "SupplierID": "82f4c419-9aad-4a79-9e47-a44d8332e736",
+    "Name": "Lighthouse Distributors Ltd",
+    "ContactName": "Jack Brown",
+    "Phone": "+44 100 881 143",
+    "Email": "sales686@lighthousedistributorsltd.com",
+    "Address": {
+      "Street": "165 Victoria Rd",
+      "City": "Manchester",
+      "PostalCode": "27958",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 3,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "f556903b-befb-405b-8c69-4a146a942448",
+    "Name": "Atlas Wholesales GmbH",
+    "ContactName": "Isla Brown",
+    "Phone": "+44 572 997 984",
+    "Email": "sales904@atlaswholesalesgmbh.com",
+    "Address": {
+      "Street": "104 Manor Rd",
+      "City": "Liverpool",
+      "PostalCode": "62904",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 7,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "74088ebb-eb49-423b-bf6e-4cda5bfd7138",
+    "Name": "Harbour Books GmbH",
+    "ContactName": "Ella Williams",
+    "Phone": "+44 946 471 868",
+    "Email": "sales745@harbourbooksgmbh.com",
+    "Address": {
+      "Street": "31 Manor Rd",
+      "City": "Liverpool",
+      "PostalCode": "21491",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 6,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "31398fad-cfea-4859-b838-7ddaefe565f2",
+    "Name": "Meridian Trade SARL",
+    "ContactName": "Olivia Williams",
+    "Phone": "+44 681 581 217",
+    "Email": "sales91@meridiantradesarl.com",
+    "Address": {
+      "Street": "185 Green Lane",
+      "City": "Liverpool",
+      "PostalCode": "12768",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 21,
+    "MinOrderQty": 20
+  },
+  {
+    "SupplierID": "1e4022a0-db85-43e9-b0db-40228d664462",
+    "Name": "Meridian Trade Co",
+    "ContactName": "Amelia Wright",
+    "Phone": "+44 397 172 367",
+    "Email": "sales805@meridiantradeco.com",
+    "Address": {
+      "Street": "41 Church St",
+      "City": "Manchester",
+      "PostalCode": "56223",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 8,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "d7c3bec4-88f5-49b3-8d41-d23564e4c7f0",
+    "Name": "Meridian Trade Co",
+    "ContactName": "Jacob Kelly",
+    "Phone": "+44 246 592 826",
+    "Email": "sales353@meridiantradeco.com",
+    "Address": {
+      "Street": "199 Park Ave",
+      "City": "Bristol",
+      "PostalCode": "65015",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 13,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "c96efda7-dfa7-4c6c-b3e6-6387903d837b",
+    "Name": "Atlas Wholesales BV",
+    "ContactName": "Oscar Edwards",
+    "Phone": "+44 910 723 820",
+    "Email": "sales159@atlaswholesalesbv.com",
+    "Address": {
+      "Street": "79 Church St",
+      "City": "Nottingham",
+      "PostalCode": "79717",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 20,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "54e96e98-d2a5-4643-a9dc-93e79030dca0",
+    "Name": "Lighthouse Distributors BV",
+    "ContactName": "Evie Brown",
+    "Phone": "+44 764 422 999",
+    "Email": "sales848@lighthousedistributorsbv.com",
+    "Address": {
+      "Street": "167 Park Ave",
+      "City": "Brighton",
+      "PostalCode": "62633",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 18,
+    "MinOrderQty": 20
+  },
+  {
+    "SupplierID": "4c08327d-7870-4df2-b0f5-9be1f229d6a1",
+    "Name": "Atlas Wholesales SARL",
+    "ContactName": "George Edwards",
+    "Phone": "+44 498 812 094",
+    "Email": "sales623@atlaswholesalessarl.com",
+    "Address": {
+      "Street": "125 Church St",
+      "City": "Leeds",
+      "PostalCode": "33857",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 16,
+    "MinOrderQty": 25
+  },
+  {
+    "SupplierID": "b776803d-ddd9-4b47-bc59-a59b6b17644d",
+    "Name": "Lighthouse Distributors BV",
+    "ContactName": "Oliver Edwards",
+    "Phone": "+44 163 978 488",
+    "Email": "sales686@lighthousedistributorsbv.com",
+    "Address": {
+      "Street": "188 Park Ave",
+      "City": "Manchester",
+      "PostalCode": "63386",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 15,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "52a3539d-e1e3-4e73-a992-431e7caf8705",
+    "Name": "Lighthouse Distributors SARL",
+    "ContactName": "Noah Williams",
+    "Phone": "+44 314 173 323",
+    "Email": "sales384@lighthousedistributorssarl.com",
+    "Address": {
+      "Street": "35 Green Lane",
+      "City": "Birmingham",
+      "PostalCode": "82637",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 10,
+    "MinOrderQty": 25
+  },
+  {
+    "SupplierID": "bb8a7ef6-ae27-46f5-98b5-4558904729c9",
+    "Name": "Pioneer Imports Ltd",
+    "ContactName": "Sophia Davies",
+    "Phone": "+44 807 454 665",
+    "Email": "sales420@pioneerimportsltd.com",
+    "Address": {
+      "Street": "113 Station Rd",
+      "City": "Oxford",
+      "PostalCode": "86617",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 14,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "88da50ec-6745-456f-a1da-46c1b694a38b",
+    "Name": "Meridian Trade BV",
+    "ContactName": "Evie Kelly",
+    "Phone": "+44 312 516 419",
+    "Email": "sales644@meridiantradebv.com",
+    "Address": {
+      "Street": "46 Green Lane",
+      "City": "Bristol",
+      "PostalCode": "29514",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 8,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "f5890f5c-27eb-44a4-943f-4791eb2d0789",
+    "Name": "Bridgewater Supplies BV",
+    "ContactName": "Harry Green",
+    "Phone": "+44 671 103 453",
+    "Email": "sales98@bridgewatersuppliesbv.com",
+    "Address": {
+      "Street": "89 Station Rd",
+      "City": "Leeds",
+      "PostalCode": "14135",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 4,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "a0437e5b-5b29-44b3-95aa-aad748ba441b",
+    "Name": "Pioneer Imports Co",
+    "ContactName": "Ava Williams",
+    "Phone": "+44 761 560 958",
+    "Email": "sales589@pioneerimportsco.com",
+    "Address": {
+      "Street": "155 Manor Rd",
+      "City": "Leeds",
+      "PostalCode": "96649",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 17,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "6c91b7ac-3d6b-4622-a4e2-b3a1f216eb90",
+    "Name": "Oakridge Books Ltd GmbH",
+    "ContactName": "George Johnson",
+    "Phone": "+44 536 397 759",
+    "Email": "sales912@oakridgebooksltdgmbh.com",
+    "Address": {
+      "Street": "23 Victoria Rd",
+      "City": "Manchester",
+      "PostalCode": "34961",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 18,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "611b2c88-ae99-43b7-b1a2-857ef779722f",
+    "Name": "Meridian Trade SARL",
+    "ContactName": "Isla Hughes",
+    "Phone": "+44 686 970 868",
+    "Email": "sales754@meridiantradesarl.com",
+    "Address": {
+      "Street": "149 Manor Rd",
+      "City": "Manchester",
+      "PostalCode": "11716",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 17,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "d0d25f3f-5679-4186-aec7-87090fc2ae10",
+    "Name": "Harbour Books BV",
+    "ContactName": "Jacob Taylor",
+    "Phone": "+44 057 259 588",
+    "Email": "sales508@harbourbooksbv.com",
+    "Address": {
+      "Street": "12 London Rd",
+      "City": "Liverpool",
+      "PostalCode": "80466",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 13,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "32929f49-cf1e-4f8d-93b2-7b08309abc53",
+    "Name": "Harbour Books BV",
+    "ContactName": "Thomas Patel",
+    "Phone": "+44 100 633 018",
+    "Email": "sales950@harbourbooksbv.com",
+    "Address": {
+      "Street": "110 High St",
+      "City": "Oxford",
+      "PostalCode": "29691",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 7,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "4238a4ca-1ba2-4de9-9d55-1adf5b677695",
+    "Name": "Pioneer Imports GmbH",
+    "ContactName": "Poppy Hughes",
+    "Phone": "+44 235 133 448",
+    "Email": "sales31@pioneerimportsgmbh.com",
+    "Address": {
+      "Street": "30 Manor Rd",
+      "City": "Leeds",
+      "PostalCode": "60293",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 8,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "b134bc86-f3bf-41b4-8f12-7a5f3205b89e",
+    "Name": "Atlas Wholesales Co",
+    "ContactName": "Harry Edwards",
+    "Phone": "+44 820 279 112",
+    "Email": "sales364@atlaswholesalesco.com",
+    "Address": {
+      "Street": "57 Green Lane",
+      "City": "London",
+      "PostalCode": "18827",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 5,
+    "MinOrderQty": 25
+  },
+  {
+    "SupplierID": "6ccc228a-231a-4f07-8328-d09b1c362a4d",
+    "Name": "Lighthouse Distributors GmbH",
+    "ContactName": "Oliver Edwards",
+    "Phone": "+44 067 846 670",
+    "Email": "sales728@lighthousedistributorsgmbh.com",
+    "Address": {
+      "Street": "36 Victoria Rd",
+      "City": "London",
+      "PostalCode": "56984",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 4,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "70125442-ec12-4e98-90c1-59e71f07960b",
+    "Name": "Meridian Trade BV",
+    "ContactName": "Isla Edwards",
+    "Phone": "+44 794 859 849",
+    "Email": "sales584@meridiantradebv.com",
+    "Address": {
+      "Street": "39 High St",
+      "City": "Birmingham",
+      "PostalCode": "21500",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 5,
+    "MinOrderQty": 50
+  },
+  {
+    "SupplierID": "b2fcfbf1-f080-4235-b9f0-e8275478030c",
+    "Name": "Harbour Books BV",
+    "ContactName": "Charlie Kelly",
+    "Phone": "+44 859 076 951",
+    "Email": "sales702@harbourbooksbv.com",
+    "Address": {
+      "Street": "174 High St",
+      "City": "Liverpool",
+      "PostalCode": "28416",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 11,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "6b773c52-04e1-4bb8-8620-f258d6fee57f",
+    "Name": "Oakridge Books Ltd GmbH",
+    "ContactName": "Evie Jones",
+    "Phone": "+44 472 392 155",
+    "Email": "sales255@oakridgebooksltdgmbh.com",
+    "Address": {
+      "Street": "164 Manor Rd",
+      "City": "London",
+      "PostalCode": "10047",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 2,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "47d51728-288c-42b6-ae5e-8a9a94653359",
+    "Name": "Harbour Books GmbH",
+    "ContactName": "Evie Thompson",
+    "Phone": "+44 915 646 013",
+    "Email": "sales603@harbourbooksgmbh.com",
+    "Address": {
+      "Street": "13 Manor Rd",
+      "City": "Nottingham",
+      "PostalCode": "18606",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 6,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "3f6ca888-5125-4d7c-9c28-1aa97ca7ae38",
+    "Name": "Harbour Books SARL",
+    "ContactName": "Oscar Brown",
+    "Phone": "+44 185 033 374",
+    "Email": "sales431@harbourbookssarl.com",
+    "Address": {
+      "Street": "17 Victoria Rd",
+      "City": "Manchester",
+      "PostalCode": "86805",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 2,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "647d0e3a-50b6-4f03-8c09-241b8521aa8d",
+    "Name": "Oakridge Books Ltd SARL",
+    "ContactName": "Oscar White",
+    "Phone": "+44 132 840 013",
+    "Email": "sales251@oakridgebooksltdsarl.com",
+    "Address": {
+      "Street": "53 Station Rd",
+      "City": "Leeds",
+      "PostalCode": "56486",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 18,
+    "MinOrderQty": 10
+  },
+  {
+    "SupplierID": "613f6b3f-88ef-46ba-a17e-72306729a161",
+    "Name": "Oakridge Books Ltd SARL",
+    "ContactName": "Mia Patel",
+    "Phone": "+44 282 467 088",
+    "Email": "sales954@oakridgebooksltdsarl.com",
+    "Address": {
+      "Street": "173 Park Ave",
+      "City": "Cambridge",
+      "PostalCode": "19822",
+      "Country": "UK"
+    },
+    "LeadTimeDays": 15,
+    "MinOrderQty": 50
+  }
+]

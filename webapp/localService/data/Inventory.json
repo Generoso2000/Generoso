@@ -1,0 +1,2702 @@
+[
+  {
+    "InventoryID": "d434a4aa-875a-4c38-8735-a3d424af0707",
+    "BookID": "60a01678-1c9a-4aa2-b9e7-5f5457bf6d99",
+    "Location": "Branch B",
+    "QuantityOnHand": 56,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1740700800000)/"
+  },
+  {
+    "InventoryID": "262a6afd-d49f-46e3-aed6-ebc36b50d83c",
+    "BookID": "c857ee79-ad03-440f-869b-fb0fa9fb0461",
+    "Location": "Main Store",
+    "QuantityOnHand": 179,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1736035200000)/"
+  },
+  {
+    "InventoryID": "0564a2aa-2466-4e9d-b885-100a84467b60",
+    "BookID": "9c07eb88-2932-47de-a496-1ab08173bd94",
+    "Location": "Main Store",
+    "QuantityOnHand": -27,
+    "ReorderPoint": 12,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1770163200000)/"
+  },
+  {
+    "InventoryID": "149cef9e-bdb5-4daa-ae91-41f89da6cd92",
+    "BookID": "c857ee79-ad03-440f-869b-fb0fa9fb0461",
+    "Location": "Branch A",
+    "QuantityOnHand": 225,
+    "ReorderPoint": 5,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1765324800000)/"
+  },
+  {
+    "InventoryID": "9ec8edd1-d8a7-4672-8702-e84188ff2b5c",
+    "BookID": "7122be9c-45b8-4f97-b149-43d420dbec75",
+    "Location": "Branch B",
+    "QuantityOnHand": 19,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1739318400000)/"
+  },
+  {
+    "InventoryID": "159e462c-89eb-4516-bb07-597abd7ca7ff",
+    "BookID": "37c3a4cb-cc51-4ced-9cd4-4c7ef4a1b833",
+    "Location": "Branch B",
+    "QuantityOnHand": 519,
+    "ReorderPoint": 19,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1752278400000)/"
+  },
+  {
+    "InventoryID": "d264b670-545d-4be9-9282-ac3303444dc5",
+    "BookID": "ad171160-8ea5-419f-8242-7b0f9731e216",
+    "Location": "Branch A",
+    "QuantityOnHand": 141,
+    "ReorderPoint": 28,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1759968000000)/"
+  },
+  {
+    "InventoryID": "39a75496-5f67-471f-9712-e65214c917bd",
+    "BookID": "be20fd87-2876-4e79-ab44-e3125f66ece0",
+    "Location": "Branch B",
+    "QuantityOnHand": 110,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1741996800000)/"
+  },
+  {
+    "InventoryID": "639caed1-1412-4632-aae5-77f8efc67952",
+    "BookID": "a9357521-97d7-4653-8e02-b1d9cb8d0b5e",
+    "Location": "Branch A",
+    "QuantityOnHand": 258,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1750550400000)/"
+  },
+  {
+    "InventoryID": "c7b03237-5654-4916-b26b-3031a1fadcaf",
+    "BookID": "790259b6-0666-47b8-b1ca-775fc9312b1a",
+    "Location": "Branch B",
+    "QuantityOnHand": 269,
+    "ReorderPoint": 14,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1759708800000)/"
+  },
+  {
+    "InventoryID": "76428d1e-3f0b-47d4-b3c3-d52216159ed3",
+    "BookID": "a9357521-97d7-4653-8e02-b1d9cb8d0b5e",
+    "Location": "Branch A",
+    "QuantityOnHand": 225,
+    "ReorderPoint": 18,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1731974400000)/"
+  },
+  {
+    "InventoryID": "3132415d-d9c7-48e9-9722-747cf0f19d5a",
+    "BookID": "fb9d58a8-7ad4-4551-99d3-855cb063a63c",
+    "Location": "Main Store",
+    "QuantityOnHand": 248,
+    "ReorderPoint": 7,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1730073600000)/"
+  },
+  {
+    "InventoryID": "ae6a9d5a-58fb-43b6-b143-aa18d21408d8",
+    "BookID": "cb6aacd9-30c3-484b-aaef-ecc41d4b24a5",
+    "Location": "Branch A",
+    "QuantityOnHand": 452,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1769472000000)/"
+  },
+  {
+    "InventoryID": "57b223f6-de19-44df-978b-7de1db1315ef",
+    "BookID": "8c94bb27-6c12-4c2c-80af-9de339536785",
+    "Location": "Branch A",
+    "QuantityOnHand": 33,
+    "ReorderPoint": 22,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1758758400000)/"
+  },
+  {
+    "InventoryID": "20a814c8-60a1-4bfb-be2d-877f00fe6a6d",
+    "BookID": "1ee43431-ea17-4caa-8914-bbe0ef7082cd",
+    "Location": "Branch A",
+    "QuantityOnHand": 381,
+    "ReorderPoint": 7,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1768694400000)/"
+  },
+  {
+    "InventoryID": "47580533-b9cb-400a-b71c-d85fef29e349",
+    "BookID": "efb0c727-8e09-43b5-a7d7-7650544bd9ae",
+    "Location": "Main Store",
+    "QuantityOnHand": 58,
+    "ReorderPoint": 8,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1766620800000)/"
+  },
+  {
+    "InventoryID": "d2f6a9ca-ab66-4772-81a4-7345ae5aef4b",
+    "BookID": "f0063868-d18d-4aad-8930-2f587e63ef69",
+    "Location": "Main Store",
+    "QuantityOnHand": 354,
+    "ReorderPoint": 13,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1749945600000)/"
+  },
+  {
+    "InventoryID": "f7addc62-d92f-4dd6-9953-5b9e66660435",
+    "BookID": "45611a9e-e9fa-422e-bab1-c062cf57a03f",
+    "Location": "Warehouse",
+    "QuantityOnHand": 20,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1719532800000)/"
+  },
+  {
+    "InventoryID": "e4f698f2-f5a9-47fd-8ef6-07360b843951",
+    "BookID": "5522763d-bdef-4a63-84f8-8da7736fb1c4",
+    "Location": "Main Store",
+    "QuantityOnHand": 20,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1774396800000)/"
+  },
+  {
+    "InventoryID": "83c96fea-f9ba-4a70-846b-e96663e843b9",
+    "BookID": "66ac8631-f3fc-49a2-adcb-a1ae3fc5f0a2",
+    "Location": "Warehouse",
+    "QuantityOnHand": 98,
+    "ReorderPoint": 28,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1720656000000)/"
+  },
+  {
+    "InventoryID": "ab776ef2-416e-46e6-8f10-3d44818a5616",
+    "BookID": "47dcf671-e249-4c5d-833c-737c46953dc1",
+    "Location": "Main Store",
+    "QuantityOnHand": 174,
+    "ReorderPoint": 19,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1760572800000)/"
+  },
+  {
+    "InventoryID": "6d40512f-c39a-4af0-b031-e98e36d6bdd5",
+    "BookID": "37803004-67be-4f08-ae12-b57a421017ae",
+    "Location": "Branch A",
+    "QuantityOnHand": -45,
+    "ReorderPoint": 14,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1740182400000)/"
+  },
+  {
+    "InventoryID": "b4a15f32-cf4f-4c36-947d-586aa91c397d",
+    "BookID": "744ecc9a-84c0-402c-a742-b20e27124316",
+    "Location": "Main Store",
+    "QuantityOnHand": -2,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1757894400000)/"
+  },
+  {
+    "InventoryID": "c147b6ce-5ff8-425a-8da4-4ae20413944b",
+    "BookID": "22fb5043-1244-442d-9799-e74f5b6a9487",
+    "Location": "Main Store",
+    "QuantityOnHand": 235,
+    "ReorderPoint": 9,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1755302400000)/"
+  },
+  {
+    "InventoryID": "887b93f7-a316-42cb-9b6e-d7a61ed0f5d9",
+    "BookID": "5542c7dc-cbf1-40d0-8e71-0a9e1b0e9e1d",
+    "Location": "Warehouse",
+    "QuantityOnHand": 346,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1755820800000)/"
+  },
+  {
+    "InventoryID": "e87d42a1-44f1-4da0-8df6-f586302e649d",
+    "BookID": "705a78b2-0fb5-4f92-8451-604b7e9cc161",
+    "Location": "Main Store",
+    "QuantityOnHand": 119,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1750377600000)/"
+  },
+  {
+    "InventoryID": "4bdbe157-4f18-41ad-8b86-d9bbe06d1d0b",
+    "BookID": "d3b1b659-ae82-49ca-a806-e5a70551c8eb",
+    "Location": "Branch A",
+    "QuantityOnHand": -28,
+    "ReorderPoint": 20,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1683676800000)/"
+  },
+  {
+    "InventoryID": "de2aca8f-64a4-42a8-839b-9c47c31f0c2f",
+    "BookID": "aba4267e-1cf6-4f7a-8665-2c242bee3b33",
+    "Location": "Branch B",
+    "QuantityOnHand": 424,
+    "ReorderPoint": 10,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1769558400000)/"
+  },
+  {
+    "InventoryID": "7fda4e67-bcc2-49d7-a972-03f6738354d0",
+    "BookID": "fdfb496d-7ba0-4277-92fe-33e40f29e987",
+    "Location": "Warehouse",
+    "QuantityOnHand": 14,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1741737600000)/"
+  },
+  {
+    "InventoryID": "26ea4c01-3d24-48bc-b8df-df93dc5a1c12",
+    "BookID": "e6c5e515-803d-4b06-9487-7336436d6a31",
+    "Location": "Branch B",
+    "QuantityOnHand": 33,
+    "ReorderPoint": 23,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1680393600000)/"
+  },
+  {
+    "InventoryID": "53b99d6c-6ca7-42b0-ab17-c51b2014a836",
+    "BookID": "fb9d58a8-7ad4-4551-99d3-855cb063a63c",
+    "Location": "Main Store",
+    "QuantityOnHand": 146,
+    "ReorderPoint": 8,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1764374400000)/"
+  },
+  {
+    "InventoryID": "ef0a1694-d553-407f-9198-33651c11d041",
+    "BookID": "44411b7d-0c2c-4235-b91a-cbde162ee303",
+    "Location": "Main Store",
+    "QuantityOnHand": 72,
+    "ReorderPoint": 10,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1771545600000)/"
+  },
+  {
+    "InventoryID": "d6c00521-8a41-4e54-abd9-bf24fdedfdc9",
+    "BookID": "5184615e-df1d-46a8-b891-815f34eeaa85",
+    "Location": "Warehouse",
+    "QuantityOnHand": -6,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1755388800000)/"
+  },
+  {
+    "InventoryID": "4e59d100-7073-40d2-a8ac-37e0288504cf",
+    "BookID": "0c15411d-7cbe-4b0d-bfe8-4ab41cc7b0fb",
+    "Location": "Branch B",
+    "QuantityOnHand": 115,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1760313600000)/"
+  },
+  {
+    "InventoryID": "24c88003-53d3-4ac0-84ea-550914eb41e7",
+    "BookID": "e4fc2c76-b5aa-47b3-86c2-cb17ed2fbe2a",
+    "Location": "Branch B",
+    "QuantityOnHand": 17,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1719619200000)/"
+  },
+  {
+    "InventoryID": "69c54808-4e19-49e5-b082-0b5b93cc483d",
+    "BookID": "2f26d277-bbd4-462c-9e0d-c8e807e81337",
+    "Location": "Branch B",
+    "QuantityOnHand": 156,
+    "ReorderPoint": 18,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1768694400000)/"
+  },
+  {
+    "InventoryID": "07a90842-97fa-4def-a8bd-b08c712cd8e7",
+    "BookID": "57c44d5a-3cac-43ba-b061-dbfd81d5a166",
+    "Location": "Main Store",
+    "QuantityOnHand": 260,
+    "ReorderPoint": 10,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1764374400000)/"
+  },
+  {
+    "InventoryID": "6db27e2a-fe39-4254-b9c9-05fa50183933",
+    "BookID": "0fbb10b4-1ca4-4996-b93d-25bed6151e08",
+    "Location": "Main Store",
+    "QuantityOnHand": 335,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1755216000000)/"
+  },
+  {
+    "InventoryID": "dad9acde-b9f7-4933-9878-e1dfa143c968",
+    "BookID": "f8fe780e-8731-419b-a4e4-99f07c4d7c6e",
+    "Location": "Warehouse",
+    "QuantityOnHand": -5,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1750809600000)/"
+  },
+  {
+    "InventoryID": "6923fe75-3e23-495c-9c6d-9f04c7c4c411",
+    "BookID": "e544784a-060b-40fb-8a8f-9bb29e600947",
+    "Location": "Branch A",
+    "QuantityOnHand": 552,
+    "ReorderPoint": 9,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1767744000000)/"
+  },
+  {
+    "InventoryID": "763e1945-a8d0-453c-af29-8e4cb70dc0fc",
+    "BookID": "9001ac8c-3fa9-4824-b196-b9db3527d000",
+    "Location": "Main Store",
+    "QuantityOnHand": 603,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1772236800000)/"
+  },
+  {
+    "InventoryID": "eb2dacf2-dc16-4e45-9ad0-76d5d7c8be37",
+    "BookID": "bb0e8e07-598f-46c0-8ce3-9bf38bcb9c53",
+    "Location": "Branch A",
+    "QuantityOnHand": -2,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1763942400000)/"
+  },
+  {
+    "InventoryID": "70ca5f31-a47e-4927-89a4-aa93cd717f01",
+    "BookID": "552cb0c6-c222-4ce2-89bd-87f7c685a949",
+    "Location": "Branch A",
+    "QuantityOnHand": 270,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1773878400000)/"
+  },
+  {
+    "InventoryID": "b84b17eb-a0de-4e4d-82cf-b0511ae26d35",
+    "BookID": "7f85dc4f-743c-4310-8471-9b3fb119d027",
+    "Location": "Main Store",
+    "QuantityOnHand": 34,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1693872000000)/"
+  },
+  {
+    "InventoryID": "22a4bbf1-b363-41ed-9cc8-92bb1fc4058e",
+    "BookID": "9c07eb88-2932-47de-a496-1ab08173bd94",
+    "Location": "Warehouse",
+    "QuantityOnHand": 4,
+    "ReorderPoint": 29,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1694476800000)/"
+  },
+  {
+    "InventoryID": "8797cad3-86a9-43c0-96ce-afde07efdff3",
+    "BookID": "d7f8fce3-a1b5-4a9c-971b-668ffa1b1295",
+    "Location": "Branch A",
+    "QuantityOnHand": 118,
+    "ReorderPoint": 19,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1761091200000)/"
+  },
+  {
+    "InventoryID": "be2f22c9-e472-4054-904d-b36a7dd259ac",
+    "BookID": "fd4ac8e7-1e8d-4b3c-9e55-00a0234517a6",
+    "Location": "Branch B",
+    "QuantityOnHand": 121,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1727654400000)/"
+  },
+  {
+    "InventoryID": "5b32732f-55c3-4451-9cf0-81134fb66b96",
+    "BookID": "a7a69673-acf2-4d27-ae0c-0bc6cd8bfae1",
+    "Location": "Main Store",
+    "QuantityOnHand": 37,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1770163200000)/"
+  },
+  {
+    "InventoryID": "fac3ae88-924b-42df-9774-7d3490dc2253",
+    "BookID": "cb6aacd9-30c3-484b-aaef-ecc41d4b24a5",
+    "Location": "Main Store",
+    "QuantityOnHand": 14,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1773532800000)/"
+  },
+  {
+    "InventoryID": "8a6c1d16-6a42-4148-a7ee-d2cebf10fa92",
+    "BookID": "e35b5ed4-8a44-430c-935c-ea0a471ff866",
+    "Location": "Branch A",
+    "QuantityOnHand": 149,
+    "ReorderPoint": 23,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1719532800000)/"
+  },
+  {
+    "InventoryID": "0c4e6d55-4924-41aa-ac23-72a968c8102c",
+    "BookID": "b84c36d2-b0b9-4764-a725-ef1c1db8ffcb",
+    "Location": "Main Store",
+    "QuantityOnHand": 80,
+    "ReorderPoint": 18,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1764460800000)/"
+  },
+  {
+    "InventoryID": "8427a39b-cc9b-4fd7-a574-f7980b02dd2f",
+    "BookID": "399f5754-58e6-499e-9ddc-23d4921c569f",
+    "Location": "Main Store",
+    "QuantityOnHand": -4,
+    "ReorderPoint": 18,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1771459200000)/"
+  },
+  {
+    "InventoryID": "2fd3d710-3b7c-418e-ac46-55cb5c3cb3e0",
+    "BookID": "62ab5f88-5081-475d-b7bc-36021051fe5b",
+    "Location": "Branch B",
+    "QuantityOnHand": 872,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1761091200000)/"
+  },
+  {
+    "InventoryID": "7920ffb7-85cd-4edd-8ad4-e6ce2e3e12f6",
+    "BookID": "fb9d58a8-7ad4-4551-99d3-855cb063a63c",
+    "Location": "Branch A",
+    "QuantityOnHand": 97,
+    "ReorderPoint": 19,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1768089600000)/"
+  },
+  {
+    "InventoryID": "38771623-8d2f-4717-9505-3ae97a20d6cd",
+    "BookID": "5df476b5-6e1a-462a-aacc-67a7f3c43b3f",
+    "Location": "Warehouse",
+    "QuantityOnHand": 192,
+    "ReorderPoint": 26,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1768262400000)/"
+  },
+  {
+    "InventoryID": "e50a25f7-98b9-47e1-8732-34fa8566b082",
+    "BookID": "b84c36d2-b0b9-4764-a725-ef1c1db8ffcb",
+    "Location": "Warehouse",
+    "QuantityOnHand": 88,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1748304000000)/"
+  },
+  {
+    "InventoryID": "cc2647a8-2222-482d-b497-90f02f3378d7",
+    "BookID": "2dca222f-a12f-4af3-a15a-dca7eab75ceb",
+    "Location": "Branch A",
+    "QuantityOnHand": 433,
+    "ReorderPoint": 29,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1759622400000)/"
+  },
+  {
+    "InventoryID": "a3d7e93a-9b4a-4ebd-88fd-79e9903914ab",
+    "BookID": "873eee28-f333-459b-a4e0-94326db49eae",
+    "Location": "Branch A",
+    "QuantityOnHand": -38,
+    "ReorderPoint": 28,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1709251200000)/"
+  },
+  {
+    "InventoryID": "7eea3f33-8c55-45c9-b3a1-09760360d0bc",
+    "BookID": "c14ee3d9-940c-4e9d-a310-53eb10d8ffb0",
+    "Location": "Main Store",
+    "QuantityOnHand": 389,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1764979200000)/"
+  },
+  {
+    "InventoryID": "26515c28-60ec-4010-8640-c7331c345be6",
+    "BookID": "e276a76f-9c40-4e87-bf78-a1cc9deb05ad",
+    "Location": "Warehouse",
+    "QuantityOnHand": 238,
+    "ReorderPoint": 18,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1699488000000)/"
+  },
+  {
+    "InventoryID": "574142fb-2b40-4c51-933e-03bf8828719f",
+    "BookID": "1c19ba88-f302-49c7-8fd6-d5a25a563e92",
+    "Location": "Branch B",
+    "QuantityOnHand": 78,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1750032000000)/"
+  },
+  {
+    "InventoryID": "5fc6549b-6970-45aa-b7e0-2fbba1000ef0",
+    "BookID": "faba3101-bdb1-47c8-977e-fffedb63fd5c",
+    "Location": "Warehouse",
+    "QuantityOnHand": 11,
+    "ReorderPoint": 14,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1772496000000)/"
+  },
+  {
+    "InventoryID": "8246fd99-be1b-402d-94be-fc229d428fa6",
+    "BookID": "5184615e-df1d-46a8-b891-815f34eeaa85",
+    "Location": "Main Store",
+    "QuantityOnHand": 14,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1766966400000)/"
+  },
+  {
+    "InventoryID": "9fc4989f-fd2c-4191-8a1f-de8fae522736",
+    "BookID": "f37e4aa1-3f4d-43b1-a8e8-55f9d1cf57cb",
+    "Location": "Warehouse",
+    "QuantityOnHand": 11,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1692230400000)/"
+  },
+  {
+    "InventoryID": "d9a83dec-cbe9-41be-a7eb-7f477bddf75e",
+    "BookID": "5da7507a-519b-4c15-b28a-c1c5b9891ce7",
+    "Location": "Branch B",
+    "QuantityOnHand": 161,
+    "ReorderPoint": 22,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1736208000000)/"
+  },
+  {
+    "InventoryID": "80b301cc-7e6c-450d-9ebd-7b1b37d96a7b",
+    "BookID": "9e09e121-146d-4e73-9d7f-a7e1fa12446b",
+    "Location": "Warehouse",
+    "QuantityOnHand": 479,
+    "ReorderPoint": 9,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1734739200000)/"
+  },
+  {
+    "InventoryID": "f4af49b3-1493-4760-8ab3-628be81999fa",
+    "BookID": "37c3a4cb-cc51-4ced-9cd4-4c7ef4a1b833",
+    "Location": "Branch A",
+    "QuantityOnHand": 326,
+    "ReorderPoint": 6,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1764979200000)/"
+  },
+  {
+    "InventoryID": "145ae6ae-5189-4aea-a383-cffbb465e07f",
+    "BookID": "f8fe780e-8731-419b-a4e4-99f07c4d7c6e",
+    "Location": "Main Store",
+    "QuantityOnHand": 333,
+    "ReorderPoint": 26,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1771459200000)/"
+  },
+  {
+    "InventoryID": "cbef752b-795f-4f06-94d9-5b660edde26a",
+    "BookID": "e6c524b3-1f06-44c9-b4de-609592b5ab1d",
+    "Location": "Warehouse",
+    "QuantityOnHand": -112,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1720915200000)/"
+  },
+  {
+    "InventoryID": "110332a5-6161-4645-a0a4-272bdf157939",
+    "BookID": "dc2b8281-c68d-427b-813e-226ea6ef5e1d",
+    "Location": "Warehouse",
+    "QuantityOnHand": 28,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1722556800000)/"
+  },
+  {
+    "InventoryID": "1f9787d6-5378-4f86-9b4f-81189b2d362e",
+    "BookID": "0c4d18d1-5216-4e2c-bbef-ca0973925cc6",
+    "Location": "Main Store",
+    "QuantityOnHand": 67,
+    "ReorderPoint": 26,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1741824000000)/"
+  },
+  {
+    "InventoryID": "cc96ed9f-3d91-4f0a-b39f-11e7bb8cca9c",
+    "BookID": "9daba1d3-de40-4239-9cb0-339cebf861bc",
+    "Location": "Branch A",
+    "QuantityOnHand": 935,
+    "ReorderPoint": 6,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1765238400000)/"
+  },
+  {
+    "InventoryID": "42e1dd08-d732-4a9c-9895-5aaff790176d",
+    "BookID": "ad171160-8ea5-419f-8242-7b0f9731e216",
+    "Location": "Branch A",
+    "QuantityOnHand": 330,
+    "ReorderPoint": 7,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1748563200000)/"
+  },
+  {
+    "InventoryID": "ebdc5c4d-e57e-4852-b45e-362ed06af8bc",
+    "BookID": "59335068-62c3-4f3d-9c1c-4f0f445a306b",
+    "Location": "Branch A",
+    "QuantityOnHand": -35,
+    "ReorderPoint": 18,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1721952000000)/"
+  },
+  {
+    "InventoryID": "c414864e-0163-4614-b300-a15fb35f4a87",
+    "BookID": "30fe2e07-b4fd-4d7a-af39-49055b6ccfa5",
+    "Location": "Branch A",
+    "QuantityOnHand": 284,
+    "ReorderPoint": 5,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1725926400000)/"
+  },
+  {
+    "InventoryID": "085707d0-31b0-4128-a224-d68ac53ef01e",
+    "BookID": "744ecc9a-84c0-402c-a742-b20e27124316",
+    "Location": "Branch A",
+    "QuantityOnHand": 98,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1756252800000)/"
+  },
+  {
+    "InventoryID": "c2f11dd3-2040-415d-ab05-908719f10685",
+    "BookID": "30535426-5215-42c5-a164-b7a873d2e691",
+    "Location": "Branch B",
+    "QuantityOnHand": 303,
+    "ReorderPoint": 7,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1766620800000)/"
+  },
+  {
+    "InventoryID": "73bb217a-751c-4ca4-8aec-6a631903616f",
+    "BookID": "1c19ba88-f302-49c7-8fd6-d5a25a563e92",
+    "Location": "Branch B",
+    "QuantityOnHand": 54,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1768608000000)/"
+  },
+  {
+    "InventoryID": "d597062c-6ae4-4a4a-8834-4f4aae7ea5d0",
+    "BookID": "45611a9e-e9fa-422e-bab1-c062cf57a03f",
+    "Location": "Branch A",
+    "QuantityOnHand": 38,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1750982400000)/"
+  },
+  {
+    "InventoryID": "069d0092-e79b-4ed7-a507-15fd5e4df553",
+    "BookID": "d7f8fce3-a1b5-4a9c-971b-668ffa1b1295",
+    "Location": "Main Store",
+    "QuantityOnHand": -21,
+    "ReorderPoint": 28,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1729900800000)/"
+  },
+  {
+    "InventoryID": "d66394b2-f3ce-4291-aad0-8188775b8d21",
+    "BookID": "4f8b5182-66ed-4451-88aa-e52c3efc68b3",
+    "Location": "Branch B",
+    "QuantityOnHand": 294,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1765324800000)/"
+  },
+  {
+    "InventoryID": "9be83baa-9962-43d6-97af-948bc7843897",
+    "BookID": "47dcf671-e249-4c5d-833c-737c46953dc1",
+    "Location": "Warehouse",
+    "QuantityOnHand": 325,
+    "ReorderPoint": 12,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1769040000000)/"
+  },
+  {
+    "InventoryID": "a2cc14cb-ef4f-4bee-8691-af9b3aca7deb",
+    "BookID": "227b86f6-3b13-4a05-bc0c-59b8229b303a",
+    "Location": "Branch B",
+    "QuantityOnHand": 371,
+    "ReorderPoint": 9,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1773187200000)/"
+  },
+  {
+    "InventoryID": "d3e4661b-e1d3-4662-ab05-834bf093eaaf",
+    "BookID": "8b03ec85-4f41-478d-85c4-bcac2a52cc3e",
+    "Location": "Warehouse",
+    "QuantityOnHand": 246,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1755734400000)/"
+  },
+  {
+    "InventoryID": "d6bad87e-e32f-46cc-99cb-37a72f6cbe2e",
+    "BookID": "59335068-62c3-4f3d-9c1c-4f0f445a306b",
+    "Location": "Warehouse",
+    "QuantityOnHand": 51,
+    "ReorderPoint": 13,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1696291200000)/"
+  },
+  {
+    "InventoryID": "7ec921ef-2c60-423d-b168-6b7c2dbf2a56",
+    "BookID": "dd685b51-cc6e-464b-9970-2127299cd99a",
+    "Location": "Main Store",
+    "QuantityOnHand": 203,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1728604800000)/"
+  },
+  {
+    "InventoryID": "c6959a1a-93d6-42ca-b292-c22f97e79011",
+    "BookID": "54bd6653-b00b-44c4-9693-5e6cb3f548b1",
+    "Location": "Branch B",
+    "QuantityOnHand": -35,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1765411200000)/"
+  },
+  {
+    "InventoryID": "8355b3ce-e6d0-4f6c-accc-b12d4643cba9",
+    "BookID": "4f8b5182-66ed-4451-88aa-e52c3efc68b3",
+    "Location": "Branch A",
+    "QuantityOnHand": 253,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1773619200000)/"
+  },
+  {
+    "InventoryID": "4578fb32-b7d2-416f-adb0-0b592bbda8d5",
+    "BookID": "5542c7dc-cbf1-40d0-8e71-0a9e1b0e9e1d",
+    "Location": "Branch A",
+    "QuantityOnHand": 96,
+    "ReorderPoint": 7,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1715558400000)/"
+  },
+  {
+    "InventoryID": "378d5613-ddd8-4f24-9a60-440d0c8d9f55",
+    "BookID": "1c19ba88-f302-49c7-8fd6-d5a25a563e92",
+    "Location": "Branch A",
+    "QuantityOnHand": 185,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1721606400000)/"
+  },
+  {
+    "InventoryID": "0050cdab-6151-4111-979a-ec4bc8cce24b",
+    "BookID": "9c07eb88-2932-47de-a496-1ab08173bd94",
+    "Location": "Branch B",
+    "QuantityOnHand": 23,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1709769600000)/"
+  },
+  {
+    "InventoryID": "9304527c-89e5-49dc-a3d4-624d60a30791",
+    "BookID": "cc99746a-cde0-4626-b1b1-e12dd9f9ace4",
+    "Location": "Branch A",
+    "QuantityOnHand": 310,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1750032000000)/"
+  },
+  {
+    "InventoryID": "2d3278fb-ed82-49b4-add4-ca2b26676f5b",
+    "BookID": "484ed3ef-09b7-47df-b290-9edddb0a1f10",
+    "Location": "Branch B",
+    "QuantityOnHand": 226,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1696896000000)/"
+  },
+  {
+    "InventoryID": "95dade6c-9d2a-4a13-9c3a-ce24ecaece6f",
+    "BookID": "bfae6a37-c40d-47aa-9fac-20f963779c8b",
+    "Location": "Warehouse",
+    "QuantityOnHand": -38,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1696032000000)/"
+  },
+  {
+    "InventoryID": "859c4a53-1c26-4d65-a6e7-e1383fc9cb90",
+    "BookID": "c291e47c-8e56-42a5-ac0a-f5a8b6ff3d07",
+    "Location": "Main Store",
+    "QuantityOnHand": 405,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1741910400000)/"
+  },
+  {
+    "InventoryID": "22bc3546-fbd5-4a5c-9887-4172f3bf16ce",
+    "BookID": "a7a69673-acf2-4d27-ae0c-0bc6cd8bfae1",
+    "Location": "Branch B",
+    "QuantityOnHand": 52,
+    "ReorderPoint": 5,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1751673600000)/"
+  },
+  {
+    "InventoryID": "71d309ea-90f3-4a8b-ad06-2627bec8ea7a",
+    "BookID": "92b5d23d-9e5e-4b07-840f-58c0234831fc",
+    "Location": "Main Store",
+    "QuantityOnHand": 242,
+    "ReorderPoint": 19,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1734480000000)/"
+  },
+  {
+    "InventoryID": "527c79b1-42a5-40a0-b611-0722a5c7ed56",
+    "BookID": "917e2677-32bd-4b92-bfee-7c51b45f61fa",
+    "Location": "Branch A",
+    "QuantityOnHand": 128,
+    "ReorderPoint": 26,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1761177600000)/"
+  },
+  {
+    "InventoryID": "88f24e06-d054-4fac-ab13-254de4aca77c",
+    "BookID": "c49cf2ec-e4c3-47d7-836d-9e6ed0ef5bb8",
+    "Location": "Branch B",
+    "QuantityOnHand": 253,
+    "ReorderPoint": 20,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1772409600000)/"
+  },
+  {
+    "InventoryID": "1b1b0612-8ba1-4991-b1ea-6f5337fca79b",
+    "BookID": "4eb735ba-6b5e-40aa-86a4-0f8b32f10e56",
+    "Location": "Warehouse",
+    "QuantityOnHand": 245,
+    "ReorderPoint": 12,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1758499200000)/"
+  },
+  {
+    "InventoryID": "f51af8c3-a9f9-4310-9230-8a74fbddffbf",
+    "BookID": "cc99746a-cde0-4626-b1b1-e12dd9f9ace4",
+    "Location": "Branch A",
+    "QuantityOnHand": 18,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1683417600000)/"
+  },
+  {
+    "InventoryID": "9026da65-2e27-4342-8523-ea897de72e66",
+    "BookID": "c857ee79-ad03-440f-869b-fb0fa9fb0461",
+    "Location": "Branch B",
+    "QuantityOnHand": 98,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1752796800000)/"
+  },
+  {
+    "InventoryID": "198b29e4-76ac-4684-856f-b65b45e54646",
+    "BookID": "c3a82523-cc91-45b8-bc5a-f70a61666dec",
+    "Location": "Main Store",
+    "QuantityOnHand": 11,
+    "ReorderPoint": 20,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1705449600000)/"
+  },
+  {
+    "InventoryID": "b212491a-6cc1-4724-b55e-8aaefd63d942",
+    "BookID": "dd54ff46-35fc-4b62-a58f-ce2c7f0aaeff",
+    "Location": "Branch A",
+    "QuantityOnHand": 287,
+    "ReorderPoint": 28,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1752883200000)/"
+  },
+  {
+    "InventoryID": "96263539-6977-4647-a39e-11be810d9a8a",
+    "BookID": "719f254d-eae2-4573-9d18-7be4900d5bce",
+    "Location": "Warehouse",
+    "QuantityOnHand": 229,
+    "ReorderPoint": 26,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1756080000000)/"
+  },
+  {
+    "InventoryID": "92ca63de-4d46-4c90-a0f7-4b8ac24aed02",
+    "BookID": "0c15411d-7cbe-4b0d-bfe8-4ab41cc7b0fb",
+    "Location": "Main Store",
+    "QuantityOnHand": 51,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1740960000000)/"
+  },
+  {
+    "InventoryID": "3f585dbc-26bb-4bd3-8ca0-fe9abf9829db",
+    "BookID": "17afb19c-a54c-4612-8f27-e633cef1e58a",
+    "Location": "Warehouse",
+    "QuantityOnHand": -38,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1723852800000)/"
+  },
+  {
+    "InventoryID": "fcf3c4fa-112f-4eaf-80e8-4c96a1f59c13",
+    "BookID": "60a01678-1c9a-4aa2-b9e7-5f5457bf6d99",
+    "Location": "Main Store",
+    "QuantityOnHand": 9,
+    "ReorderPoint": 13,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1736380800000)/"
+  },
+  {
+    "InventoryID": "aa9c7181-8de5-48d2-9453-4d07ed93d3ac",
+    "BookID": "503112d3-fd62-422e-8848-23d26607be8c",
+    "Location": "Warehouse",
+    "QuantityOnHand": 460,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1748736000000)/"
+  },
+  {
+    "InventoryID": "618a7182-8ccb-4d81-83d5-e0c52fe8d883",
+    "BookID": "862d93bc-4ea3-4501-99aa-8df84ba7ca24",
+    "Location": "Main Store",
+    "QuantityOnHand": 334,
+    "ReorderPoint": 10,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1752710400000)/"
+  },
+  {
+    "InventoryID": "7aeb3425-4611-4b34-9a94-94b8e7649de5",
+    "BookID": "862d93bc-4ea3-4501-99aa-8df84ba7ca24",
+    "Location": "Branch B",
+    "QuantityOnHand": 60,
+    "ReorderPoint": 13,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1682035200000)/"
+  },
+  {
+    "InventoryID": "bcb8a11f-1e8c-489c-8e36-3bab91b7621a",
+    "BookID": "775a9e02-363e-4e59-9086-6b75ba5ca113",
+    "Location": "Branch B",
+    "QuantityOnHand": 105,
+    "ReorderPoint": 19,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1772928000000)/"
+  },
+  {
+    "InventoryID": "b537e578-821f-4739-bd66-07bcb8829b10",
+    "BookID": "8c94bb27-6c12-4c2c-80af-9de339536785",
+    "Location": "Warehouse",
+    "QuantityOnHand": 515,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1774137600000)/"
+  },
+  {
+    "InventoryID": "28b75bdc-87bf-4b69-b512-b72474a7b61e",
+    "BookID": "7ce2c860-d601-4c3d-a3f1-8d1c4f9b3c38",
+    "Location": "Warehouse",
+    "QuantityOnHand": 338,
+    "ReorderPoint": 22,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1762732800000)/"
+  },
+  {
+    "InventoryID": "8436ad95-18b8-4b5f-987e-74f72c63b617",
+    "BookID": "475b009e-0831-4c52-a969-ea670f8bdd64",
+    "Location": "Branch B",
+    "QuantityOnHand": 360,
+    "ReorderPoint": 22,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1745712000000)/"
+  },
+  {
+    "InventoryID": "f7aa81a0-a243-481b-9bc9-6bc203146154",
+    "BookID": "862d93bc-4ea3-4501-99aa-8df84ba7ca24",
+    "Location": "Branch B",
+    "QuantityOnHand": 122,
+    "ReorderPoint": 19,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1743638400000)/"
+  },
+  {
+    "InventoryID": "a88e30e4-5deb-4e71-8641-c748571f4044",
+    "BookID": "d3b1b659-ae82-49ca-a806-e5a70551c8eb",
+    "Location": "Branch B",
+    "QuantityOnHand": 15,
+    "ReorderPoint": 8,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1736380800000)/"
+  },
+  {
+    "InventoryID": "f74ce2bf-80b2-46d0-9059-3682af3925cd",
+    "BookID": "039f443e-6f78-4910-a189-0197ddeb2c1e",
+    "Location": "Warehouse",
+    "QuantityOnHand": 54,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1698451200000)/"
+  },
+  {
+    "InventoryID": "03f1fb97-74d3-470e-adeb-2767c23df320",
+    "BookID": "8811a949-052f-4ebb-a38e-64ea9e2ee891",
+    "Location": "Main Store",
+    "QuantityOnHand": 110,
+    "ReorderPoint": 23,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1700524800000)/"
+  },
+  {
+    "InventoryID": "4a1e10be-69ef-40f0-bca8-13455716c8a4",
+    "BookID": "57c44d5a-3cac-43ba-b061-dbfd81d5a166",
+    "Location": "Branch B",
+    "QuantityOnHand": 23,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1761264000000)/"
+  },
+  {
+    "InventoryID": "a229a319-900b-43b7-b14a-fcdc7e7f52fd",
+    "BookID": "873eee28-f333-459b-a4e0-94326db49eae",
+    "Location": "Main Store",
+    "QuantityOnHand": -18,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1740787200000)/"
+  },
+  {
+    "InventoryID": "4a604f16-4819-48a8-8891-7268b316a1bc",
+    "BookID": "89f7c4d8-93ef-46a5-85b3-7665e413548f",
+    "Location": "Branch A",
+    "QuantityOnHand": 102,
+    "ReorderPoint": 28,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1768521600000)/"
+  },
+  {
+    "InventoryID": "84fb47d0-ecd4-4e6c-b06b-7c57dbea6081",
+    "BookID": "c057f829-0027-4a03-b0a4-e84ae450747b",
+    "Location": "Branch B",
+    "QuantityOnHand": 100,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1717200000000)/"
+  },
+  {
+    "InventoryID": "9abfc0c6-ad14-4541-aaaf-56ed39218f3e",
+    "BookID": "d3a22f2f-f6cc-4add-b2ea-410544bc9d64",
+    "Location": "Branch B",
+    "QuantityOnHand": 254,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1765584000000)/"
+  },
+  {
+    "InventoryID": "d7d6e399-918f-4b47-9b88-daea0b4d4fac",
+    "BookID": "8c94bb27-6c12-4c2c-80af-9de339536785",
+    "Location": "Branch A",
+    "QuantityOnHand": 1,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1752969600000)/"
+  },
+  {
+    "InventoryID": "bd60a6d4-0253-490f-82eb-b8a1ace295cc",
+    "BookID": "0c4d18d1-5216-4e2c-bbef-ca0973925cc6",
+    "Location": "Branch A",
+    "QuantityOnHand": 233,
+    "ReorderPoint": 13,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1708732800000)/"
+  },
+  {
+    "InventoryID": "fbda5526-29e4-4da3-ad0e-fdef328d257f",
+    "BookID": "8b03ec85-4f41-478d-85c4-bcac2a52cc3e",
+    "Location": "Main Store",
+    "QuantityOnHand": 565,
+    "ReorderPoint": 26,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1744588800000)/"
+  },
+  {
+    "InventoryID": "d62e8967-f67d-47bb-aa6f-e605595a30d9",
+    "BookID": "47552bb1-0fbe-4e91-a98b-3c643404bd84",
+    "Location": "Branch B",
+    "QuantityOnHand": -9,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1758326400000)/"
+  },
+  {
+    "InventoryID": "d4f9bb17-6031-4def-aa64-6376ba2a40e2",
+    "BookID": "cc99746a-cde0-4626-b1b1-e12dd9f9ace4",
+    "Location": "Branch A",
+    "QuantityOnHand": 164,
+    "ReorderPoint": 26,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1767398400000)/"
+  },
+  {
+    "InventoryID": "62959ccb-8eda-4c16-a955-e03e059c7cf7",
+    "BookID": "6ad469b8-1d0d-4827-9a16-b65bdca844be",
+    "Location": "Warehouse",
+    "QuantityOnHand": 140,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1734134400000)/"
+  },
+  {
+    "InventoryID": "65d4ef03-5678-4942-a1df-88d0758b723d",
+    "BookID": "719f254d-eae2-4573-9d18-7be4900d5bce",
+    "Location": "Main Store",
+    "QuantityOnHand": 133,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1741046400000)/"
+  },
+  {
+    "InventoryID": "8b6d8764-5c3c-443b-8125-3629e4ea8a5f",
+    "BookID": "9c07eb88-2932-47de-a496-1ab08173bd94",
+    "Location": "Warehouse",
+    "QuantityOnHand": 39,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1709596800000)/"
+  },
+  {
+    "InventoryID": "6640a01b-bddd-4926-9096-6ef43de39226",
+    "BookID": "66ac8631-f3fc-49a2-adcb-a1ae3fc5f0a2",
+    "Location": "Warehouse",
+    "QuantityOnHand": 98,
+    "ReorderPoint": 6,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1769644800000)/"
+  },
+  {
+    "InventoryID": "4d134641-e699-4c7c-995f-765048261b63",
+    "BookID": "52a63001-b211-4370-9919-832383d43933",
+    "Location": "Main Store",
+    "QuantityOnHand": 190,
+    "ReorderPoint": 29,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1768435200000)/"
+  },
+  {
+    "InventoryID": "b1320109-3821-4ab5-8501-40ef99213947",
+    "BookID": "7f85dc4f-743c-4310-8471-9b3fb119d027",
+    "Location": "Branch A",
+    "QuantityOnHand": 469,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1767571200000)/"
+  },
+  {
+    "InventoryID": "0ab0721e-ffd6-49b3-993b-94dac5685b0b",
+    "BookID": "24c0dd78-3179-4f8f-934d-a16ec05aab26",
+    "Location": "Main Store",
+    "QuantityOnHand": 64,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1770336000000)/"
+  },
+  {
+    "InventoryID": "0cfa2f8c-5b98-46db-a34e-67007e9ccf1e",
+    "BookID": "d4171b5f-bafa-42da-ba13-162b82b350e4",
+    "Location": "Warehouse",
+    "QuantityOnHand": 318,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1755907200000)/"
+  },
+  {
+    "InventoryID": "952951b4-b062-40fa-853c-4a7bcc2b033f",
+    "BookID": "f8fe780e-8731-419b-a4e4-99f07c4d7c6e",
+    "Location": "Branch B",
+    "QuantityOnHand": 267,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1725580800000)/"
+  },
+  {
+    "InventoryID": "ee07195b-2c57-47bd-a37a-efaddb6cec61",
+    "BookID": "6ad469b8-1d0d-4827-9a16-b65bdca844be",
+    "Location": "Branch B",
+    "QuantityOnHand": 106,
+    "ReorderPoint": 12,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1683072000000)/"
+  },
+  {
+    "InventoryID": "fa6382ab-8b9b-4962-8e86-37aabc660a93",
+    "BookID": "a0467893-1e8f-4a14-b181-2a1ed2fd01a6",
+    "Location": "Branch A",
+    "QuantityOnHand": 279,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1763856000000)/"
+  },
+  {
+    "InventoryID": "7df978b3-f9d9-4861-9e21-d4fa1fa0fd7a",
+    "BookID": "2deb50b5-7486-48df-b186-dbb5bb7ef5b8",
+    "Location": "Branch A",
+    "QuantityOnHand": 424,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1749081600000)/"
+  },
+  {
+    "InventoryID": "de3fdaba-8365-4c88-ab99-f9108d1138c0",
+    "BookID": "52a63001-b211-4370-9919-832383d43933",
+    "Location": "Warehouse",
+    "QuantityOnHand": 71,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1684800000000)/"
+  },
+  {
+    "InventoryID": "6a038376-a565-4c37-b969-e8b572784d1a",
+    "BookID": "5542c7dc-cbf1-40d0-8e71-0a9e1b0e9e1d",
+    "Location": "Warehouse",
+    "QuantityOnHand": 64,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1770681600000)/"
+  },
+  {
+    "InventoryID": "99007aaa-39bf-4efa-8d40-c97bae3380f7",
+    "BookID": "22fb5043-1244-442d-9799-e74f5b6a9487",
+    "Location": "Warehouse",
+    "QuantityOnHand": 108,
+    "ReorderPoint": 14,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1735689600000)/"
+  },
+  {
+    "InventoryID": "15d4f857-3a90-4a5f-afe5-e6d8d3b55c22",
+    "BookID": "20b16781-213e-4eba-adc5-68681089b625",
+    "Location": "Main Store",
+    "QuantityOnHand": 232,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1729382400000)/"
+  },
+  {
+    "InventoryID": "07060f76-de6f-4bd5-b3df-d45cc5d10e71",
+    "BookID": "5863e769-6d49-475a-abfb-d48f0f6c33b9",
+    "Location": "Branch A",
+    "QuantityOnHand": 53,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1724457600000)/"
+  },
+  {
+    "InventoryID": "93803aea-8c53-4451-94a5-8a4916fd04b8",
+    "BookID": "24fedcc2-4293-4b27-a5b9-45e6248cfc73",
+    "Location": "Branch B",
+    "QuantityOnHand": 413,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1757376000000)/"
+  },
+  {
+    "InventoryID": "0d7c9e65-593c-4bac-9ac4-2d3e71b2ab44",
+    "BookID": "4b9cb231-dea8-4aa3-b149-f9ff9bd02c9b",
+    "Location": "Main Store",
+    "QuantityOnHand": 136,
+    "ReorderPoint": 22,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1774483200000)/"
+  },
+  {
+    "InventoryID": "172da6f9-7afa-49d8-9714-b8e37325938e",
+    "BookID": "30c17586-b0a3-4197-ad42-809b8d6b5576",
+    "Location": "Branch A",
+    "QuantityOnHand": 438,
+    "ReorderPoint": 29,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1766707200000)/"
+  },
+  {
+    "InventoryID": "b75c67f8-90b3-41f1-8043-984a3ca3211b",
+    "BookID": "dc2b8281-c68d-427b-813e-226ea6ef5e1d",
+    "Location": "Main Store",
+    "QuantityOnHand": 45,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1767571200000)/"
+  },
+  {
+    "InventoryID": "4f49a96d-8a30-4f2a-9849-b8c9ff7ee98b",
+    "BookID": "da8bf574-78a7-42fb-ad88-1d87511cbe31",
+    "Location": "Branch A",
+    "QuantityOnHand": 262,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1754438400000)/"
+  },
+  {
+    "InventoryID": "4f57f595-81c5-43cc-a905-b27667e3d9da",
+    "BookID": "181bd79c-4c2b-40b4-bd76-8a0ae97a69e8",
+    "Location": "Warehouse",
+    "QuantityOnHand": 212,
+    "ReorderPoint": 9,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1761177600000)/"
+  },
+  {
+    "InventoryID": "dbefe4bb-d3fe-4bcb-82e0-e2b3601f7892",
+    "BookID": "e544784a-060b-40fb-8a8f-9bb29e600947",
+    "Location": "Branch B",
+    "QuantityOnHand": 73,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1713312000000)/"
+  },
+  {
+    "InventoryID": "52b1991c-a830-4cac-8ee7-743556d1dbc0",
+    "BookID": "f47ff49c-6270-4999-8934-c3bb92c5ed3f",
+    "Location": "Branch B",
+    "QuantityOnHand": 28,
+    "ReorderPoint": 19,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1765324800000)/"
+  },
+  {
+    "InventoryID": "b4ce3343-a6bf-46a7-8b30-977ea54ccf2d",
+    "BookID": "3fc980ac-17f6-47f8-8adf-e11181069522",
+    "Location": "Branch A",
+    "QuantityOnHand": 80,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1759017600000)/"
+  },
+  {
+    "InventoryID": "79845de0-2adb-48b3-8af1-f2e467e2cec2",
+    "BookID": "e92db85b-1b5c-4325-a1a9-5bedb0bb3390",
+    "Location": "Warehouse",
+    "QuantityOnHand": 11,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1682035200000)/"
+  },
+  {
+    "InventoryID": "00272795-c6dc-4133-8384-9976744c9a5b",
+    "BookID": "47552bb1-0fbe-4e91-a98b-3c643404bd84",
+    "Location": "Warehouse",
+    "QuantityOnHand": 213,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1769990400000)/"
+  },
+  {
+    "InventoryID": "fb547e2e-0be2-4f8c-88eb-f48dd307cc6e",
+    "BookID": "4b9cb231-dea8-4aa3-b149-f9ff9bd02c9b",
+    "Location": "Branch B",
+    "QuantityOnHand": 55,
+    "ReorderPoint": 8,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1701216000000)/"
+  },
+  {
+    "InventoryID": "aa0e595c-e8fd-4c40-9979-6d7f22eaa8e0",
+    "BookID": "c057f829-0027-4a03-b0a4-e84ae450747b",
+    "Location": "Branch A",
+    "QuantityOnHand": 275,
+    "ReorderPoint": 28,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1774915200000)/"
+  },
+  {
+    "InventoryID": "69528301-5447-4082-be66-c730c6f2f0b3",
+    "BookID": "a0467893-1e8f-4a14-b181-2a1ed2fd01a6",
+    "Location": "Branch A",
+    "QuantityOnHand": -2,
+    "ReorderPoint": 6,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1768521600000)/"
+  },
+  {
+    "InventoryID": "8c90dea4-4495-430f-8f02-767d4f14d1f3",
+    "BookID": "89f7c4d8-93ef-46a5-85b3-7665e413548f",
+    "Location": "Branch B",
+    "QuantityOnHand": 315,
+    "ReorderPoint": 6,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1774656000000)/"
+  },
+  {
+    "InventoryID": "78052bdd-48ec-485f-9c41-ab87b969c506",
+    "BookID": "e35b5ed4-8a44-430c-935c-ea0a471ff866",
+    "Location": "Branch B",
+    "QuantityOnHand": 78,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1769212800000)/"
+  },
+  {
+    "InventoryID": "4564094b-1c37-4a7d-8970-638ab7f49611",
+    "BookID": "77207e58-c55a-4920-a4f1-0a80070e2d03",
+    "Location": "Branch B",
+    "QuantityOnHand": 108,
+    "ReorderPoint": 13,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1752364800000)/"
+  },
+  {
+    "InventoryID": "0de02f2f-7c50-4777-8746-8ff3ef7d2795",
+    "BookID": "8a15284d-bdd0-43dd-a3ef-c98db0e9cb67",
+    "Location": "Branch A",
+    "QuantityOnHand": 107,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1773187200000)/"
+  },
+  {
+    "InventoryID": "6f0d46c1-8580-4c9e-bc70-325836951703",
+    "BookID": "98feaed4-4fff-4edf-891d-82ef230de9d5",
+    "Location": "Branch B",
+    "QuantityOnHand": 264,
+    "ReorderPoint": 12,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1708905600000)/"
+  },
+  {
+    "InventoryID": "7800b4f0-4347-4773-b25e-fbeb58960ecb",
+    "BookID": "01a934fa-f5d8-4010-8e48-20a35566f8a2",
+    "Location": "Branch A",
+    "QuantityOnHand": 439,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1722988800000)/"
+  },
+  {
+    "InventoryID": "d23684a2-552c-424d-8728-196090085241",
+    "BookID": "ad171160-8ea5-419f-8242-7b0f9731e216",
+    "Location": "Branch B",
+    "QuantityOnHand": 48,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1691107200000)/"
+  },
+  {
+    "InventoryID": "dca3dae6-f6a9-4e9c-937e-619eca180158",
+    "BookID": "9c07eb88-2932-47de-a496-1ab08173bd94",
+    "Location": "Branch B",
+    "QuantityOnHand": 204,
+    "ReorderPoint": 20,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1715126400000)/"
+  },
+  {
+    "InventoryID": "4e520b2d-1c58-44dc-8014-0fdd812b528e",
+    "BookID": "37803004-67be-4f08-ae12-b57a421017ae",
+    "Location": "Branch A",
+    "QuantityOnHand": 141,
+    "ReorderPoint": 5,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1701043200000)/"
+  },
+  {
+    "InventoryID": "c07a39cf-8ab6-4028-b517-183790d61d90",
+    "BookID": "1c19ba88-f302-49c7-8fd6-d5a25a563e92",
+    "Location": "Warehouse",
+    "QuantityOnHand": 25,
+    "ReorderPoint": 6,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1753315200000)/"
+  },
+  {
+    "InventoryID": "bcdd17d7-e43b-454c-91f2-3e0215943e92",
+    "BookID": "340f3713-2443-45a6-9cb6-18b4205813e9",
+    "Location": "Branch B",
+    "QuantityOnHand": 207,
+    "ReorderPoint": 22,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1732665600000)/"
+  },
+  {
+    "InventoryID": "5e345b75-0fea-4053-a92a-db3532775bd0",
+    "BookID": "228ac526-8d7c-4344-816e-86555963b767",
+    "Location": "Main Store",
+    "QuantityOnHand": 61,
+    "ReorderPoint": 8,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1751846400000)/"
+  },
+  {
+    "InventoryID": "b8601b08-c6a3-40e3-a434-da01da684b06",
+    "BookID": "8fc084e4-1172-493e-bafc-0c08d0cd89ac",
+    "Location": "Main Store",
+    "QuantityOnHand": 136,
+    "ReorderPoint": 19,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1729814400000)/"
+  },
+  {
+    "InventoryID": "4f83f979-8b5b-4684-a354-cd545be1e524",
+    "BookID": "7122be9c-45b8-4f97-b149-43d420dbec75",
+    "Location": "Branch A",
+    "QuantityOnHand": -33,
+    "ReorderPoint": 12,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1752105600000)/"
+  },
+  {
+    "InventoryID": "b1a2c0bc-dd43-4ca5-98f8-6b54e5e13f00",
+    "BookID": "7ce2c860-d601-4c3d-a3f1-8d1c4f9b3c38",
+    "Location": "Main Store",
+    "QuantityOnHand": 53,
+    "ReorderPoint": 19,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1726531200000)/"
+  },
+  {
+    "InventoryID": "de03a3f2-4c91-48a7-bfcc-8b6f2ef08581",
+    "BookID": "52677b28-605f-4311-b5fe-1daea92e961a",
+    "Location": "Warehouse",
+    "QuantityOnHand": 86,
+    "ReorderPoint": 19,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1740787200000)/"
+  },
+  {
+    "InventoryID": "d06e9ecc-7eae-4c9f-b427-d2cbf9fdfac1",
+    "BookID": "773314b3-0580-43c2-8192-a177760c7f96",
+    "Location": "Branch B",
+    "QuantityOnHand": -10,
+    "ReorderPoint": 7,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1772064000000)/"
+  },
+  {
+    "InventoryID": "faf7085a-be39-4526-b3bf-bb57c5e44e0a",
+    "BookID": "873eee28-f333-459b-a4e0-94326db49eae",
+    "Location": "Branch B",
+    "QuantityOnHand": 81,
+    "ReorderPoint": 20,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1700956800000)/"
+  },
+  {
+    "InventoryID": "cf7ee31b-a514-413c-bf92-bf7dbd8a4de6",
+    "BookID": "533117bd-6787-4a21-91f4-2c0c4ab7d194",
+    "Location": "Main Store",
+    "QuantityOnHand": -62,
+    "ReorderPoint": 22,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1742774400000)/"
+  },
+  {
+    "InventoryID": "fd319d0f-b576-4a67-967e-00f9107208eb",
+    "BookID": "ad171160-8ea5-419f-8242-7b0f9731e216",
+    "Location": "Main Store",
+    "QuantityOnHand": 134,
+    "ReorderPoint": 22,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1772582400000)/"
+  },
+  {
+    "InventoryID": "a8a14458-6b74-4ef0-a09c-1c7d2fd66654",
+    "BookID": "0f46798c-8874-43dd-b88b-37ab6c218494",
+    "Location": "Main Store",
+    "QuantityOnHand": 462,
+    "ReorderPoint": 29,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1762992000000)/"
+  },
+  {
+    "InventoryID": "118fbe14-e56d-4b15-81d9-98d57a93ecee",
+    "BookID": "873eee28-f333-459b-a4e0-94326db49eae",
+    "Location": "Warehouse",
+    "QuantityOnHand": 199,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1733788800000)/"
+  },
+  {
+    "InventoryID": "a19961bf-e7fa-491d-9462-930fe429e87f",
+    "BookID": "97cae1be-aaa7-46e8-aa8e-753dbf979a14",
+    "Location": "Main Store",
+    "QuantityOnHand": 328,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1748304000000)/"
+  },
+  {
+    "InventoryID": "a6bf0fdf-cfea-41ac-b209-c4c1105a50f0",
+    "BookID": "5522763d-bdef-4a63-84f8-8da7736fb1c4",
+    "Location": "Main Store",
+    "QuantityOnHand": 189,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1774396800000)/"
+  },
+  {
+    "InventoryID": "d1c9e147-33ff-4e65-b466-33899237ad99",
+    "BookID": "c49cf2ec-e4c3-47d7-836d-9e6ed0ef5bb8",
+    "Location": "Main Store",
+    "QuantityOnHand": 56,
+    "ReorderPoint": 13,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1680998400000)/"
+  },
+  {
+    "InventoryID": "2361a8ea-5f37-49d1-818b-6e0cd1071b76",
+    "BookID": "efb0c727-8e09-43b5-a7d7-7650544bd9ae",
+    "Location": "Warehouse",
+    "QuantityOnHand": 185,
+    "ReorderPoint": 20,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1704931200000)/"
+  },
+  {
+    "InventoryID": "81f3fced-babd-4c85-983f-66a7cd1b07d4",
+    "BookID": "0c4d18d1-5216-4e2c-bbef-ca0973925cc6",
+    "Location": "Branch A",
+    "QuantityOnHand": 156,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1774742400000)/"
+  },
+  {
+    "InventoryID": "169c6db0-0f9f-4bcc-9734-fa5a01318f88",
+    "BookID": "d44920db-3df9-49cc-b289-8bb9d146554b",
+    "Location": "Warehouse",
+    "QuantityOnHand": 285,
+    "ReorderPoint": 7,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1736380800000)/"
+  },
+  {
+    "InventoryID": "813487ac-347d-42a2-9c89-93d52a310bfd",
+    "BookID": "b26e0c85-70d7-4959-8466-40b34dd02804",
+    "Location": "Warehouse",
+    "QuantityOnHand": 183,
+    "ReorderPoint": 8,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1729900800000)/"
+  },
+  {
+    "InventoryID": "ede29028-9270-4ac5-a52d-8fcb8a7ebd98",
+    "BookID": "bd551af9-5633-4d90-a1f2-f0edae14b806",
+    "Location": "Branch A",
+    "QuantityOnHand": -31,
+    "ReorderPoint": 22,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1718668800000)/"
+  },
+  {
+    "InventoryID": "52732e0f-9c6c-400f-b604-0d5b823df422",
+    "BookID": "52677b28-605f-4311-b5fe-1daea92e961a",
+    "Location": "Warehouse",
+    "QuantityOnHand": 7,
+    "ReorderPoint": 10,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1710547200000)/"
+  },
+  {
+    "InventoryID": "8ad32b4a-8540-4d36-9731-5877fa4c81c8",
+    "BookID": "d4171b5f-bafa-42da-ba13-162b82b350e4",
+    "Location": "Warehouse",
+    "QuantityOnHand": 5,
+    "ReorderPoint": 12,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1693440000000)/"
+  },
+  {
+    "InventoryID": "b0a2d192-c1d7-4594-a281-b6edfed8bab2",
+    "BookID": "ff0edb30-83ed-460b-965b-c71f5acc94f6",
+    "Location": "Branch B",
+    "QuantityOnHand": 306,
+    "ReorderPoint": 20,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1769644800000)/"
+  },
+  {
+    "InventoryID": "bd799556-2273-4274-bd7a-2cc869d95bca",
+    "BookID": "5522763d-bdef-4a63-84f8-8da7736fb1c4",
+    "Location": "Main Store",
+    "QuantityOnHand": 85,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1719100800000)/"
+  },
+  {
+    "InventoryID": "2c6d5033-066f-496d-ae4a-285518d319ce",
+    "BookID": "38ec477d-3fba-4476-a424-a99322f6b21d",
+    "Location": "Branch A",
+    "QuantityOnHand": 529,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1767571200000)/"
+  },
+  {
+    "InventoryID": "7fd3a915-d3a8-41ef-9ed3-a5d5d4542eb5",
+    "BookID": "917e2677-32bd-4b92-bfee-7c51b45f61fa",
+    "Location": "Branch B",
+    "QuantityOnHand": 58,
+    "ReorderPoint": 18,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1709683200000)/"
+  },
+  {
+    "InventoryID": "946ea5bc-70c4-43a3-9acb-ab4e010e78eb",
+    "BookID": "d3b1b659-ae82-49ca-a806-e5a70551c8eb",
+    "Location": "Main Store",
+    "QuantityOnHand": 32,
+    "ReorderPoint": 12,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1710201600000)/"
+  },
+  {
+    "InventoryID": "e571e1b7-e4b1-44fe-b8f4-5f3725de41d1",
+    "BookID": "faba3101-bdb1-47c8-977e-fffedb63fd5c",
+    "Location": "Branch B",
+    "QuantityOnHand": 82,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1699920000000)/"
+  },
+  {
+    "InventoryID": "4ab668ac-0770-49db-b4a1-62377d8ed0e1",
+    "BookID": "4f1b41c7-218d-4f11-af86-1ae1f6a91349",
+    "Location": "Main Store",
+    "QuantityOnHand": 248,
+    "ReorderPoint": 8,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1747958400000)/"
+  },
+  {
+    "InventoryID": "9b2bae17-c898-4ef2-9c5c-65c582f66a18",
+    "BookID": "ef09fd48-c240-45ef-8b51-0d6a04791447",
+    "Location": "Branch A",
+    "QuantityOnHand": 17,
+    "ReorderPoint": 8,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1774483200000)/"
+  },
+  {
+    "InventoryID": "2814fbcd-93d1-4a26-aca9-a013eb076820",
+    "BookID": "873eee28-f333-459b-a4e0-94326db49eae",
+    "Location": "Branch B",
+    "QuantityOnHand": 94,
+    "ReorderPoint": 26,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1727395200000)/"
+  },
+  {
+    "InventoryID": "66aff9f6-c804-497a-8f49-d24102e0ce40",
+    "BookID": "552cb0c6-c222-4ce2-89bd-87f7c685a949",
+    "Location": "Main Store",
+    "QuantityOnHand": 77,
+    "ReorderPoint": 7,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1752364800000)/"
+  },
+  {
+    "InventoryID": "e61af36c-8a68-424a-8ee7-1018ad0dc606",
+    "BookID": "66ac8631-f3fc-49a2-adcb-a1ae3fc5f0a2",
+    "Location": "Branch B",
+    "QuantityOnHand": 359,
+    "ReorderPoint": 5,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1771977600000)/"
+  },
+  {
+    "InventoryID": "c7fad2c8-5b56-4521-adbc-d9a12df91e76",
+    "BookID": "30fe2e07-b4fd-4d7a-af39-49055b6ccfa5",
+    "Location": "Branch A",
+    "QuantityOnHand": -16,
+    "ReorderPoint": 22,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1743724800000)/"
+  },
+  {
+    "InventoryID": "3cd33498-25b4-425a-ac1f-d7c29554a016",
+    "BookID": "5522763d-bdef-4a63-84f8-8da7736fb1c4",
+    "Location": "Branch B",
+    "QuantityOnHand": 75,
+    "ReorderPoint": 13,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1685491200000)/"
+  },
+  {
+    "InventoryID": "af886238-d5e2-4912-bcd7-4be783bd7925",
+    "BookID": "4eb735ba-6b5e-40aa-86a4-0f8b32f10e56",
+    "Location": "Main Store",
+    "QuantityOnHand": 419,
+    "ReorderPoint": 5,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1769299200000)/"
+  },
+  {
+    "InventoryID": "4b276b0a-b252-4e9b-84c9-3fc09cadf431",
+    "BookID": "3fc980ac-17f6-47f8-8adf-e11181069522",
+    "Location": "Branch A",
+    "QuantityOnHand": 181,
+    "ReorderPoint": 8,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1753747200000)/"
+  },
+  {
+    "InventoryID": "4b4ac03e-7032-4eaf-bc87-ec222c5e6d35",
+    "BookID": "790259b6-0666-47b8-b1ca-775fc9312b1a",
+    "Location": "Warehouse",
+    "QuantityOnHand": -5,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1743033600000)/"
+  },
+  {
+    "InventoryID": "148f4e70-2870-433e-8e3d-e54deb11ef8c",
+    "BookID": "d9458f98-df0b-453d-ae8d-897037f5ac21",
+    "Location": "Main Store",
+    "QuantityOnHand": -7,
+    "ReorderPoint": 22,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1771804800000)/"
+  },
+  {
+    "InventoryID": "51d4df8d-eda4-4dd2-9c82-1c7fa1cf75d1",
+    "BookID": "484ed3ef-09b7-47df-b290-9edddb0a1f10",
+    "Location": "Main Store",
+    "QuantityOnHand": 43,
+    "ReorderPoint": 18,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1704240000000)/"
+  },
+  {
+    "InventoryID": "0dd3ee6a-875a-426b-a8e2-0dbb3422da80",
+    "BookID": "4f628baa-e28a-41d8-8c9e-21a16bdbb94c",
+    "Location": "Branch B",
+    "QuantityOnHand": 165,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1765929600000)/"
+  },
+  {
+    "InventoryID": "c35f478b-6e67-4c24-be02-04ca85c337f1",
+    "BookID": "672e83a9-9ffc-442a-9fe5-27ce015b5193",
+    "Location": "Main Store",
+    "QuantityOnHand": 659,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1770163200000)/"
+  },
+  {
+    "InventoryID": "e2ce5bfa-33e7-4866-9a65-1aec88db42ae",
+    "BookID": "dd54ff46-35fc-4b62-a58f-ce2c7f0aaeff",
+    "Location": "Warehouse",
+    "QuantityOnHand": 144,
+    "ReorderPoint": 14,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1726444800000)/"
+  },
+  {
+    "InventoryID": "66e0d6bf-8af2-44f4-be0c-3de628c3151d",
+    "BookID": "7141202c-be14-4b0f-bd13-6053a264e54b",
+    "Location": "Branch B",
+    "QuantityOnHand": 49,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1771545600000)/"
+  },
+  {
+    "InventoryID": "34b65164-661b-49a4-bb68-a0ede5e213b0",
+    "BookID": "d3b1b659-ae82-49ca-a806-e5a70551c8eb",
+    "Location": "Branch B",
+    "QuantityOnHand": 14,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1763078400000)/"
+  },
+  {
+    "InventoryID": "31149926-16de-41cf-8865-be23e70f0527",
+    "BookID": "5c9dba06-47f1-4bca-86bf-707d3d40dc45",
+    "Location": "Warehouse",
+    "QuantityOnHand": 14,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1749600000000)/"
+  },
+  {
+    "InventoryID": "e35da812-3cef-4569-98b9-bceeb62612ff",
+    "BookID": "c49cf2ec-e4c3-47d7-836d-9e6ed0ef5bb8",
+    "Location": "Branch A",
+    "QuantityOnHand": 144,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1732147200000)/"
+  },
+  {
+    "InventoryID": "d2e2c180-9584-487b-8658-bf46031d2597",
+    "BookID": "8811a949-052f-4ebb-a38e-64ea9e2ee891",
+    "Location": "Warehouse",
+    "QuantityOnHand": 110,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1692144000000)/"
+  },
+  {
+    "InventoryID": "398753d8-31b8-44bb-8a56-d3b4abd05871",
+    "BookID": "6ad469b8-1d0d-4827-9a16-b65bdca844be",
+    "Location": "Main Store",
+    "QuantityOnHand": 61,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1706400000000)/"
+  },
+  {
+    "InventoryID": "756ae714-d259-40c0-9853-4c768b9f77f4",
+    "BookID": "4f628baa-e28a-41d8-8c9e-21a16bdbb94c",
+    "Location": "Branch B",
+    "QuantityOnHand": 47,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1767139200000)/"
+  },
+  {
+    "InventoryID": "c15d2181-3a26-47ea-8454-a9ba36f1c305",
+    "BookID": "039f443e-6f78-4910-a189-0197ddeb2c1e",
+    "Location": "Warehouse",
+    "QuantityOnHand": 43,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1748044800000)/"
+  },
+  {
+    "InventoryID": "bc7d7192-c694-43b5-95ee-124e1428c066",
+    "BookID": "dd685b51-cc6e-464b-9970-2127299cd99a",
+    "Location": "Warehouse",
+    "QuantityOnHand": 53,
+    "ReorderPoint": 26,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1771977600000)/"
+  },
+  {
+    "InventoryID": "b2c762b2-9f81-4619-a956-6c38ed2f37c0",
+    "BookID": "399f5754-58e6-499e-9ddc-23d4921c569f",
+    "Location": "Warehouse",
+    "QuantityOnHand": 85,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1729036800000)/"
+  },
+  {
+    "InventoryID": "6bc9d1c3-a3ec-487a-8f2e-4a507606de7d",
+    "BookID": "98feaed4-4fff-4edf-891d-82ef230de9d5",
+    "Location": "Branch B",
+    "QuantityOnHand": 95,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1727395200000)/"
+  },
+  {
+    "InventoryID": "c2d0e101-34fa-4bc0-bf58-806c4f5a8c49",
+    "BookID": "bd551af9-5633-4d90-a1f2-f0edae14b806",
+    "Location": "Warehouse",
+    "QuantityOnHand": 333,
+    "ReorderPoint": 7,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1758585600000)/"
+  },
+  {
+    "InventoryID": "0ad97b92-cb69-45ba-9365-019d3b0b78bd",
+    "BookID": "5da7507a-519b-4c15-b28a-c1c5b9891ce7",
+    "Location": "Branch B",
+    "QuantityOnHand": 109,
+    "ReorderPoint": 26,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1746921600000)/"
+  },
+  {
+    "InventoryID": "17022fd9-419b-4add-9ce9-087b722355d2",
+    "BookID": "f8fe780e-8731-419b-a4e4-99f07c4d7c6e",
+    "Location": "Main Store",
+    "QuantityOnHand": 82,
+    "ReorderPoint": 23,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1765065600000)/"
+  },
+  {
+    "InventoryID": "ff58375a-1bc5-4bce-8ef2-39cc5d1d1e62",
+    "BookID": "6ad469b8-1d0d-4827-9a16-b65bdca844be",
+    "Location": "Branch B",
+    "QuantityOnHand": 37,
+    "ReorderPoint": 10,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1721347200000)/"
+  },
+  {
+    "InventoryID": "2a871582-208d-4f3c-b8f7-27750d22d44e",
+    "BookID": "7141202c-be14-4b0f-bd13-6053a264e54b",
+    "Location": "Branch B",
+    "QuantityOnHand": 192,
+    "ReorderPoint": 24,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1763856000000)/"
+  },
+  {
+    "InventoryID": "bb76b1a6-33ed-409a-918d-2f7bc4fce832",
+    "BookID": "db70c396-dc0a-4a00-b0d4-eb8dfab91ba3",
+    "Location": "Main Store",
+    "QuantityOnHand": -43,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1762473600000)/"
+  },
+  {
+    "InventoryID": "a5f167ed-72ea-433f-bf2b-9921c3065985",
+    "BookID": "52677b28-605f-4311-b5fe-1daea92e961a",
+    "Location": "Branch B",
+    "QuantityOnHand": -3,
+    "ReorderPoint": 12,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1772409600000)/"
+  },
+  {
+    "InventoryID": "75862fcc-f8ee-47db-ac01-902840cb71af",
+    "BookID": "1c19ba88-f302-49c7-8fd6-d5a25a563e92",
+    "Location": "Main Store",
+    "QuantityOnHand": 46,
+    "ReorderPoint": 23,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1702425600000)/"
+  },
+  {
+    "InventoryID": "672f99fc-b85d-4e4c-89f9-39dc30ec0a84",
+    "BookID": "991b9d93-83f8-4f00-bcfa-1287919c1394",
+    "Location": "Branch A",
+    "QuantityOnHand": 269,
+    "ReorderPoint": 22,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1746230400000)/"
+  },
+  {
+    "InventoryID": "ca3fb992-c5b5-4223-a193-376150d27e21",
+    "BookID": "faba3101-bdb1-47c8-977e-fffedb63fd5c",
+    "Location": "Warehouse",
+    "QuantityOnHand": 385,
+    "ReorderPoint": 29,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1733616000000)/"
+  },
+  {
+    "InventoryID": "26d6697f-5eb2-4277-b766-26f56bacd979",
+    "BookID": "8811a949-052f-4ebb-a38e-64ea9e2ee891",
+    "Location": "Warehouse",
+    "QuantityOnHand": -42,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1731110400000)/"
+  },
+  {
+    "InventoryID": "7c6786a2-dbb7-49f5-a88b-7911d5d86733",
+    "BookID": "dc2b8281-c68d-427b-813e-226ea6ef5e1d",
+    "Location": "Branch B",
+    "QuantityOnHand": 26,
+    "ReorderPoint": 14,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1683417600000)/"
+  },
+  {
+    "InventoryID": "ec696b99-46ba-4bd4-a109-96f90263e34c",
+    "BookID": "bfae6a37-c40d-47aa-9fac-20f963779c8b",
+    "Location": "Branch B",
+    "QuantityOnHand": 327,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1755993600000)/"
+  },
+  {
+    "InventoryID": "73b266db-7b05-46a6-8561-e0f3686f15d3",
+    "BookID": "760fa975-1b2e-4295-9119-7df4c34f9625",
+    "Location": "Warehouse",
+    "QuantityOnHand": 170,
+    "ReorderPoint": 18,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1762214400000)/"
+  },
+  {
+    "InventoryID": "225a2767-76ee-4e4f-a0d7-a0784b48e476",
+    "BookID": "c49cf2ec-e4c3-47d7-836d-9e6ed0ef5bb8",
+    "Location": "Branch A",
+    "QuantityOnHand": 224,
+    "ReorderPoint": 19,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1753228800000)/"
+  },
+  {
+    "InventoryID": "9b7a3f2c-9dda-4bb1-bcbf-b88e1af23e28",
+    "BookID": "335272da-6152-4911-9f51-7b09bfa04bf1",
+    "Location": "Main Store",
+    "QuantityOnHand": 522,
+    "ReorderPoint": 28,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1763337600000)/"
+  },
+  {
+    "InventoryID": "f75c6872-6e58-4797-8766-ec355b23f4fb",
+    "BookID": "775a9e02-363e-4e59-9086-6b75ba5ca113",
+    "Location": "Warehouse",
+    "QuantityOnHand": 38,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1760659200000)/"
+  },
+  {
+    "InventoryID": "35daec1c-3249-42eb-ac17-dba4f5b0b45e",
+    "BookID": "ad421f8d-f1cb-49b6-a98b-de059bec53d6",
+    "Location": "Warehouse",
+    "QuantityOnHand": 261,
+    "ReorderPoint": 20,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1757289600000)/"
+  },
+  {
+    "InventoryID": "a7ab8ff7-54a3-46b1-8c5c-0af119c7d258",
+    "BookID": "0c15411d-7cbe-4b0d-bfe8-4ab41cc7b0fb",
+    "Location": "Branch A",
+    "QuantityOnHand": 208,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1765065600000)/"
+  },
+  {
+    "InventoryID": "4fedd3d5-2990-4628-815c-b1e29d031cf9",
+    "BookID": "a7a69673-acf2-4d27-ae0c-0bc6cd8bfae1",
+    "Location": "Branch B",
+    "QuantityOnHand": -2,
+    "ReorderPoint": 28,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1713571200000)/"
+  },
+  {
+    "InventoryID": "82a93dad-caeb-4586-ac92-81dd488b8fd0",
+    "BookID": "917e2677-32bd-4b92-bfee-7c51b45f61fa",
+    "Location": "Warehouse",
+    "QuantityOnHand": 83,
+    "ReorderPoint": 20,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1733529600000)/"
+  },
+  {
+    "InventoryID": "0d8e8717-e6ac-45f0-9f2a-09815121c4dc",
+    "BookID": "142e5820-b9b4-438c-b96c-e9ed495fc805",
+    "Location": "Branch B",
+    "QuantityOnHand": 114,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1773705600000)/"
+  },
+  {
+    "InventoryID": "b52d326d-2e84-4fa2-8302-5a88d359c4ca",
+    "BookID": "155d3415-bf93-4c28-b939-79ff23860270",
+    "Location": "Main Store",
+    "QuantityOnHand": 288,
+    "ReorderPoint": 5,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1754006400000)/"
+  },
+  {
+    "InventoryID": "a0312ec1-c3a1-4520-9ef9-2c01403ffac0",
+    "BookID": "dc2b8281-c68d-427b-813e-226ea6ef5e1d",
+    "Location": "Branch A",
+    "QuantityOnHand": 264,
+    "ReorderPoint": 28,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1741824000000)/"
+  },
+  {
+    "InventoryID": "03c85237-aa4f-4ecc-8443-4c53a6e8ed4b",
+    "BookID": "6ad469b8-1d0d-4827-9a16-b65bdca844be",
+    "Location": "Main Store",
+    "QuantityOnHand": 292,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1762560000000)/"
+  },
+  {
+    "InventoryID": "64ff208b-7965-4b81-8b3d-39ca8848d4b2",
+    "BookID": "991b9d93-83f8-4f00-bcfa-1287919c1394",
+    "Location": "Branch A",
+    "QuantityOnHand": 338,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1765152000000)/"
+  },
+  {
+    "InventoryID": "1ea1e27c-2325-4433-a9f7-8bf2b8bdb56d",
+    "BookID": "44411b7d-0c2c-4235-b91a-cbde162ee303",
+    "Location": "Main Store",
+    "QuantityOnHand": 127,
+    "ReorderPoint": 26,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1769817600000)/"
+  },
+  {
+    "InventoryID": "ec2bd3ec-0ed6-412f-8695-538f547740d9",
+    "BookID": "760fa975-1b2e-4295-9119-7df4c34f9625",
+    "Location": "Branch B",
+    "QuantityOnHand": 260,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1753488000000)/"
+  },
+  {
+    "InventoryID": "7873087e-c7fc-41eb-b775-4ec9d8bbc057",
+    "BookID": "5c9dba06-47f1-4bca-86bf-707d3d40dc45",
+    "Location": "Branch B",
+    "QuantityOnHand": 38,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1717200000000)/"
+  },
+  {
+    "InventoryID": "72ad08a9-76f7-48f4-b124-7dff5a190223",
+    "BookID": "c857ee79-ad03-440f-869b-fb0fa9fb0461",
+    "Location": "Branch A",
+    "QuantityOnHand": 38,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1696636800000)/"
+  },
+  {
+    "InventoryID": "5cfc3658-a932-459d-8720-c485e59bbcca",
+    "BookID": "3fc980ac-17f6-47f8-8adf-e11181069522",
+    "Location": "Branch B",
+    "QuantityOnHand": 460,
+    "ReorderPoint": 20,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1765152000000)/"
+  },
+  {
+    "InventoryID": "c09b66ae-c4e4-491b-b3ce-1a463ba0bed0",
+    "BookID": "55322206-5e69-438f-b3c1-4f5ddfbef29f",
+    "Location": "Warehouse",
+    "QuantityOnHand": 192,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1758931200000)/"
+  },
+  {
+    "InventoryID": "964aa402-2f1d-45ee-ba9b-0f55f6038e54",
+    "BookID": "bc45e849-960d-47ea-bbee-8c18806e4b86",
+    "Location": "Main Store",
+    "QuantityOnHand": 65,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1762819200000)/"
+  },
+  {
+    "InventoryID": "6a513f4c-241a-4e82-81a8-0900d1ea202c",
+    "BookID": "bfae6a37-c40d-47aa-9fac-20f963779c8b",
+    "Location": "Main Store",
+    "QuantityOnHand": 67,
+    "ReorderPoint": 28,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1758240000000)/"
+  },
+  {
+    "InventoryID": "bc360903-8c3e-4df9-8cf8-64b8fa8a038c",
+    "BookID": "c14ee3d9-940c-4e9d-a310-53eb10d8ffb0",
+    "Location": "Branch B",
+    "QuantityOnHand": 8,
+    "ReorderPoint": 29,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1767225600000)/"
+  },
+  {
+    "InventoryID": "f5822579-d466-4275-a953-e96a4408e320",
+    "BookID": "2dca222f-a12f-4af3-a15a-dca7eab75ceb",
+    "Location": "Main Store",
+    "QuantityOnHand": 13,
+    "ReorderPoint": 6,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1758067200000)/"
+  },
+  {
+    "InventoryID": "12366a84-60bc-44bf-9ab6-736039f2cc95",
+    "BookID": "760fa975-1b2e-4295-9119-7df4c34f9625",
+    "Location": "Warehouse",
+    "QuantityOnHand": -7,
+    "ReorderPoint": 23,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1698537600000)/"
+  },
+  {
+    "InventoryID": "293117ec-5ef0-4340-ae73-a4190e9ea356",
+    "BookID": "306dd2c5-fa22-4f67-b452-5701807f1302",
+    "Location": "Main Store",
+    "QuantityOnHand": 96,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1738108800000)/"
+  },
+  {
+    "InventoryID": "96a6d4a0-10dc-4311-8f0b-08908aa2ce5c",
+    "BookID": "744ecc9a-84c0-402c-a742-b20e27124316",
+    "Location": "Main Store",
+    "QuantityOnHand": 24,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1702944000000)/"
+  },
+  {
+    "InventoryID": "72027e61-d874-4bb3-9afb-be1abf68fe9e",
+    "BookID": "ef4b27f6-9c30-4a60-b514-c7553d7ee2d4",
+    "Location": "Branch A",
+    "QuantityOnHand": 589,
+    "ReorderPoint": 8,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1722211200000)/"
+  },
+  {
+    "InventoryID": "55b9c39d-afec-4644-8320-46e2f3763e3d",
+    "BookID": "60a01678-1c9a-4aa2-b9e7-5f5457bf6d99",
+    "Location": "Branch B",
+    "QuantityOnHand": -11,
+    "ReorderPoint": 22,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1705190400000)/"
+  },
+  {
+    "InventoryID": "f2af82f0-367d-44ca-8155-fbbb5d076a04",
+    "BookID": "5df476b5-6e1a-462a-aacc-67a7f3c43b3f",
+    "Location": "Warehouse",
+    "QuantityOnHand": 400,
+    "ReorderPoint": 5,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1758240000000)/"
+  },
+  {
+    "InventoryID": "2f670960-97be-490f-b71c-3212fa7baf49",
+    "BookID": "705a78b2-0fb5-4f92-8451-604b7e9cc161",
+    "Location": "Warehouse",
+    "QuantityOnHand": 79,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1768348800000)/"
+  },
+  {
+    "InventoryID": "5e24378c-5f68-4c2f-8edb-3eddec0c7c31",
+    "BookID": "b26e0c85-70d7-4959-8466-40b34dd02804",
+    "Location": "Warehouse",
+    "QuantityOnHand": 104,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1702771200000)/"
+  },
+  {
+    "InventoryID": "969a5313-ba46-48cc-8e48-acc1fa10f7ef",
+    "BookID": "c7ef185b-a7a4-49ad-87fb-5a77fc1d11fd",
+    "Location": "Branch A",
+    "QuantityOnHand": 225,
+    "ReorderPoint": 9,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1722384000000)/"
+  },
+  {
+    "InventoryID": "443f0046-8efe-430c-a053-4e8440a3db50",
+    "BookID": "340f3713-2443-45a6-9cb6-18b4205813e9",
+    "Location": "Branch A",
+    "QuantityOnHand": 27,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1689379200000)/"
+  },
+  {
+    "InventoryID": "99d79445-f330-4e75-8b19-40d70e2b325a",
+    "BookID": "37803004-67be-4f08-ae12-b57a421017ae",
+    "Location": "Branch B",
+    "QuantityOnHand": 68,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1772668800000)/"
+  },
+  {
+    "InventoryID": "d19d3a7f-9bd1-4b0f-b0fc-833b8fd0dbb8",
+    "BookID": "039f443e-6f78-4910-a189-0197ddeb2c1e",
+    "Location": "Warehouse",
+    "QuantityOnHand": 178,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1735257600000)/"
+  },
+  {
+    "InventoryID": "3009762c-2722-413c-bfd5-c7e826ec3a98",
+    "BookID": "921ab38a-6c72-403d-9d1f-49f115ff95f8",
+    "Location": "Warehouse",
+    "QuantityOnHand": 198,
+    "ReorderPoint": 26,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1732320000000)/"
+  },
+  {
+    "InventoryID": "e03746c0-709e-4317-ba01-38424696d210",
+    "BookID": "8c94bb27-6c12-4c2c-80af-9de339536785",
+    "Location": "Warehouse",
+    "QuantityOnHand": 56,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1718582400000)/"
+  },
+  {
+    "InventoryID": "dffb3d9d-1a42-43e5-8f5d-f63eb05df972",
+    "BookID": "9be9bdfc-78a4-4322-b29e-4eb8f4c02412",
+    "Location": "Main Store",
+    "QuantityOnHand": 216,
+    "ReorderPoint": 13,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1752105600000)/"
+  },
+  {
+    "InventoryID": "553b914a-35a8-4153-bf77-d48b7485ad02",
+    "BookID": "7fdaf9b9-df89-4cf4-a3e3-104cf5acf216",
+    "Location": "Main Store",
+    "QuantityOnHand": 285,
+    "ReorderPoint": 17,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1759363200000)/"
+  },
+  {
+    "InventoryID": "67b20a9d-d149-41d7-b259-3b41667ef1aa",
+    "BookID": "306dd2c5-fa22-4f67-b452-5701807f1302",
+    "Location": "Branch B",
+    "QuantityOnHand": 51,
+    "ReorderPoint": 10,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1760832000000)/"
+  },
+  {
+    "InventoryID": "eda3f963-cb5e-4b8a-bfd7-bbed32d648f9",
+    "BookID": "aaa63fe5-63ad-4779-8fb8-14cd4e6c3abc",
+    "Location": "Branch B",
+    "QuantityOnHand": 335,
+    "ReorderPoint": 18,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1734825600000)/"
+  },
+  {
+    "InventoryID": "4437de20-5748-4b70-b03a-0846c8e32e5b",
+    "BookID": "77207e58-c55a-4920-a4f1-0a80070e2d03",
+    "Location": "Warehouse",
+    "QuantityOnHand": 25,
+    "ReorderPoint": 9,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1740182400000)/"
+  },
+  {
+    "InventoryID": "ba35ec93-48bd-44e2-bd17-e3d2a65942d2",
+    "BookID": "c56de113-6fec-4aab-99fc-bdbc8133b79d",
+    "Location": "Branch B",
+    "QuantityOnHand": 126,
+    "ReorderPoint": 29,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1744243200000)/"
+  },
+  {
+    "InventoryID": "ebdf960c-59a6-4ea1-bf51-1d67c0bb309c",
+    "BookID": "43003c9e-5617-4188-9252-c5d5e4fc5d5e",
+    "Location": "Main Store",
+    "QuantityOnHand": 214,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1751673600000)/"
+  },
+  {
+    "InventoryID": "31c57092-5b1e-4619-9a2c-5f28c5930971",
+    "BookID": "c3a82523-cc91-45b8-bc5a-f70a61666dec",
+    "Location": "Main Store",
+    "QuantityOnHand": 181,
+    "ReorderPoint": 11,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1703376000000)/"
+  },
+  {
+    "InventoryID": "87c93efd-8b12-45dc-b41f-7c1186fb837c",
+    "BookID": "5863e769-6d49-475a-abfb-d48f0f6c33b9",
+    "Location": "Branch B",
+    "QuantityOnHand": 363,
+    "ReorderPoint": 26,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1771027200000)/"
+  },
+  {
+    "InventoryID": "1780ce6c-b677-4175-b1ea-81cebca9144d",
+    "BookID": "142e5820-b9b4-438c-b96c-e9ed495fc805",
+    "Location": "Main Store",
+    "QuantityOnHand": 135,
+    "ReorderPoint": 8,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1722556800000)/"
+  },
+  {
+    "InventoryID": "871ac353-78e6-41ad-b6a9-6d5893d4aeeb",
+    "BookID": "e6c5e515-803d-4b06-9487-7336436d6a31",
+    "Location": "Branch B",
+    "QuantityOnHand": 6,
+    "ReorderPoint": 8,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1685923200000)/"
+  },
+  {
+    "InventoryID": "314b378a-f688-430a-b389-f0d3374ad720",
+    "BookID": "6ad469b8-1d0d-4827-9a16-b65bdca844be",
+    "Location": "Main Store",
+    "QuantityOnHand": 141,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1725926400000)/"
+  },
+  {
+    "InventoryID": "24bbb17f-b7ca-4da0-ac14-1b42541cdca6",
+    "BookID": "45611a9e-e9fa-422e-bab1-c062cf57a03f",
+    "Location": "Branch A",
+    "QuantityOnHand": 49,
+    "ReorderPoint": 9,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1717545600000)/"
+  },
+  {
+    "InventoryID": "6e509f8e-fa39-46d1-8f08-ede730a4ad90",
+    "BookID": "083faa97-de86-4f7a-bf9e-255b6f12dbc9",
+    "Location": "Branch B",
+    "QuantityOnHand": 457,
+    "ReorderPoint": 9,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1770336000000)/"
+  },
+  {
+    "InventoryID": "c90436dc-d27f-485d-8769-bc8b8adb31b2",
+    "BookID": "5df476b5-6e1a-462a-aacc-67a7f3c43b3f",
+    "Location": "Branch B",
+    "QuantityOnHand": 18,
+    "ReorderPoint": 12,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1738281600000)/"
+  },
+  {
+    "InventoryID": "fa4d2a4c-e573-4fdc-9332-b91cacd1395a",
+    "BookID": "7141202c-be14-4b0f-bd13-6053a264e54b",
+    "Location": "Warehouse",
+    "QuantityOnHand": 82,
+    "ReorderPoint": 15,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1761696000000)/"
+  },
+  {
+    "InventoryID": "d6592224-1d79-42c7-aed6-a27d6c532016",
+    "BookID": "d7f8fce3-a1b5-4a9c-971b-668ffa1b1295",
+    "Location": "Branch B",
+    "QuantityOnHand": 219,
+    "ReorderPoint": 30,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1764288000000)/"
+  },
+  {
+    "InventoryID": "8e51e530-003a-4461-ae3f-6dbce6b34785",
+    "BookID": "92b5d23d-9e5e-4b07-840f-58c0234831fc",
+    "Location": "Main Store",
+    "QuantityOnHand": 48,
+    "ReorderPoint": 8,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1766016000000)/"
+  },
+  {
+    "InventoryID": "9422aebe-cdf4-4ae5-b5b3-d2032fd37670",
+    "BookID": "fdfb496d-7ba0-4277-92fe-33e40f29e987",
+    "Location": "Warehouse",
+    "QuantityOnHand": -25,
+    "ReorderPoint": 14,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1741132800000)/"
+  },
+  {
+    "InventoryID": "d3e99339-5b13-44b1-ada4-ec6ef77a1044",
+    "BookID": "9be9bdfc-78a4-4322-b29e-4eb8f4c02412",
+    "Location": "Warehouse",
+    "QuantityOnHand": 68,
+    "ReorderPoint": 25,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1744329600000)/"
+  },
+  {
+    "InventoryID": "5fa5d6cc-918d-4931-8151-27f7d5d981a6",
+    "BookID": "4b9cb231-dea8-4aa3-b149-f9ff9bd02c9b",
+    "Location": "Warehouse",
+    "QuantityOnHand": 171,
+    "ReorderPoint": 20,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1702339200000)/"
+  },
+  {
+    "InventoryID": "48b4fd42-49db-44c7-926e-947423304e56",
+    "BookID": "30535426-5215-42c5-a164-b7a873d2e691",
+    "Location": "Warehouse",
+    "QuantityOnHand": 154,
+    "ReorderPoint": 21,
+    "ReorderQuantity": 20,
+    "LastStockedDate": "/Date(1748736000000)/"
+  },
+  {
+    "InventoryID": "fb448163-a5bd-4ff6-b690-75133e82bc9d",
+    "BookID": "1d15c843-968f-4c38-988f-3fd10f6a153b",
+    "Location": "Branch B",
+    "QuantityOnHand": 410,
+    "ReorderPoint": 29,
+    "ReorderQuantity": 30,
+    "LastStockedDate": "/Date(1766188800000)/"
+  },
+  {
+    "InventoryID": "9c0c790b-e464-4f04-a51f-79569d8fb0ca",
+    "BookID": "55322206-5e69-438f-b3c1-4f5ddfbef29f",
+    "Location": "Warehouse",
+    "QuantityOnHand": 99,
+    "ReorderPoint": 27,
+    "ReorderQuantity": 50,
+    "LastStockedDate": "/Date(1755993600000)/"
+  },
+  {
+    "InventoryID": "cdd36dd0-7a5f-4114-8105-ceeca93d6452",
+    "BookID": "d48b8d84-49c8-4a0c-ba4e-c129f51648fa",
+    "Location": "Branch B",
+    "QuantityOnHand": 61,
+    "ReorderPoint": 16,
+    "ReorderQuantity": 100,
+    "LastStockedDate": "/Date(1738368000000)/"
+  },
+  {
+    "InventoryID": "14e4d3a1-d661-45a3-a090-0629012bdbea",
+    "BookID": "be20fd87-2876-4e79-ab44-e3125f66ece0",
+    "Location": "Branch A",
+    "QuantityOnHand": 187,
+    "ReorderPoint": 23,
+    "ReorderQuantity": 10,
+    "LastStockedDate": "/Date(1730160000000)/"
+  }
+]

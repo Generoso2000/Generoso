@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<edmx:Edmx Version="1.0" xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx">
+    <edmx:DataServices m:DataServiceVersion="2.0" xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata">
+        <Schema Namespace="BookstoreService" xmlns="http://schemas.microsoft.com/ado/2008/09/edm" xmlns:sap="http://www.sap.com/Protocols/SAPData">
+            <ComplexType Name="ClientAddress">
+                <Property Name="Street" Type="Edm.String" Nullable="true" MaxLength="255" />
+                <Property Name="City" Type="Edm.String" Nullable="true" MaxLength="100" />
+                <Property Name="State" Type="Edm.String" Nullable="true" MaxLength="100" />
+                <Property Name="PostalCode" Type="Edm.String" Nullable="true" MaxLength="20" />
+                <Property Name="Country" Type="Edm.String" Nullable="true" MaxLength="100" />
+            </ComplexType>
+            <ComplexType Name="SupplierAddress">
+                <Property Name="Street" Type="Edm.String" Nullable="true" MaxLength="255" />
+                <Property Name="City" Type="Edm.String" Nullable="true" MaxLength="100" />
+                <Property Name="PostalCode" Type="Edm.String" Nullable="true" MaxLength="20" />
+                <Property Name="Country" Type="Edm.String" Nullable="true" MaxLength="100" />
+            </ComplexType>
+            <EntityType Name="Book">
+                <Key>
+                    <PropertyRef Name="BookID" />
+                </Key>
+                <Property Name="BookID" Type="Edm.Guid" Nullable="false" />
+                <Property Name="ISBN" Type="Edm.String" Nullable="false" MaxLength="20" />
+                <Property Name="Title" Type="Edm.String" Nullable="false" MaxLength="255" />
+                <Property Name="Subtitle" Type="Edm.String" Nullable="true" MaxLength="255" />
+                <Property Name="Publisher" Type="Edm.String" Nullable="false" MaxLength="255" />
+                <Property Name="PublicationYear" Type="Edm.Int32" Nullable="false" />
+                <Property Name="Language" Type="Edm.String" Nullable="false" MaxLength="50" />
+                <Property Name="Pages" Type="Edm.Int32" Nullable="false" />
+                <Property Name="RecommendedRetailPriceEUR" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="2" />
+                <Property Name="CostPriceEstimateEUR" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="2" />
+                <NavigationProperty Name="InventoryItems" Relationship="BookstoreService.FK_Inventory_Book" FromRole="Book" ToRole="Inventory" />
+                <NavigationProperty Name="Transactions" Relationship="BookstoreService.FK_Transaction_Book" FromRole="Book" ToRole="Transaction" />
+                <NavigationProperty Name="Authors" Relationship="BookstoreService.FK_BookAuthor_Book" FromRole="Book" ToRole="BookAuthor" />
+                <NavigationProperty Name="Genres" Relationship="BookstoreService.FK_BookGenre_Book" FromRole="Book" ToRole="BookGenre" />
+            </EntityType>
+            <EntityType Name="Inventory">
+                <Key>
+                    <PropertyRef Name="InventoryID" />
+                </Key>
+                <Property Name="InventoryID" Type="Edm.Guid" Nullable="false" />
+                <Property Name="BookID" Type="Edm.Guid" Nullable="false" />
+                <Property Name="Location" Type="Edm.String" Nullable="false" MaxLength="100" />
+                <Property Name="QuantityOnHand" Type="Edm.Int32" Nullable="false" />
+                <Property Name="ReorderPoint" Type="Edm.Int32" Nullable="false" />
+                <Property Name="ReorderQuantity" Type="Edm.Int32" Nullable="false" />
+                <Property Name="LastStockedDate" Type="Edm.DateTime" Nullable="false" sap:display-format="Date" />
+                <NavigationProperty Name="Book" Relationship="BookstoreService.FK_Inventory_Book" FromRole="Inventory" ToRole="Book" />
+            </EntityType>
+            <EntityType Name="Client">
+                <Key>
+                    <PropertyRef Name="ClientID" />
+                </Key>
+                <Property Name="ClientID" Type="Edm.Guid" Nullable="false" />
+                <Property Name="FirstName" Type="Edm.String" Nullable="false" MaxLength="100" />
+                <Property Name="LastName" Type="Edm.String" Nullable="false" MaxLength="100" />
+                <Property Name="Email" Type="Edm.String" Nullable="false" MaxLength="255" />
+                <Property Name="Phone" Type="Edm.String" Nullable="false" MaxLength="40" />
+                <Property Name="Address" Type="BookstoreService.ClientAddress" Nullable="true" />
+                <Property Name="LoyaltyMember" Type="Edm.Boolean" Nullable="false" />
+                <Property Name="JoinDate" Type="Edm.DateTime" Nullable="false" sap:display-format="Date" />
+                <Property Name="TotalSpentEUR" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="2" />
+                <NavigationProperty Name="Transactions" Relationship="BookstoreService.FK_Transaction_Client" FromRole="Client" ToRole="Transaction" />
+            </EntityType>
+            <EntityType Name="Supplier">
+                <Key>
+                    <PropertyRef Name="SupplierID" />
+                </Key>
+                <Property Name="SupplierID" Type="Edm.Guid" Nullable="false" />
+                <Property Name="Name" Type="Edm.String" Nullable="false" MaxLength="255" />
+                <Property Name="ContactName" Type="Edm.String" Nullable="false" MaxLength="255" />
+                <Property Name="Phone" Type="Edm.String" Nullable="false" MaxLength="40" />
+                <Property Name="Email" Type="Edm.String" Nullable="false" MaxLength="255" />
+                <Property Name="Address" Type="BookstoreService.SupplierAddress" Nullable="true" />
+                <Property Name="LeadTimeDays" Type="Edm.Int32" Nullable="false" />
+                <Property Name="MinOrderQty" Type="Edm.Int32" Nullable="false" />
+                <NavigationProperty Name="Transactions" Relationship="BookstoreService.FK_Transaction_Supplier" FromRole="Supplier" ToRole="Transaction" />
+            </EntityType>
+            <EntityType Name="Transaction">
+                <Key>
+                    <PropertyRef Name="TransactionID" />
+                </Key>
+                <Property Name="TransactionID" Type="Edm.Guid" Nullable="false" />
+                <Property Name="TransactionType" Type="Edm.String" Nullable="false" MaxLength="20" />
+                <Property Name="Date" Type="Edm.DateTime" Nullable="false" sap:display-format="Date" />
+                <Property Name="BookID" Type="Edm.Guid" Nullable="false" />
+                <Property Name="Quantity" Type="Edm.Int32" Nullable="false" />
+                <Property Name="UnitPriceEUR" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="2" />
+                <Property Name="TotalAmountEUR" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="2" />
+                <Property Name="ClientID" Type="Edm.Guid" Nullable="true" />
+                <Property Name="SupplierID" Type="Edm.Guid" Nullable="true" />
+                <Property Name="PaymentMethod" Type="Edm.String" Nullable="true" MaxLength="40" />
+                <Property Name="DiscountPct" Type="Edm.Decimal" Nullable="false" Precision="5" Scale="2" />
+                <Property Name="TaxAmountEUR" Type="Edm.Decimal" Nullable="false" Precision="13" Scale="2" />
+                <Property Name="InvoiceNumber" Type="Edm.String" Nullable="false" MaxLength="50" />
+                <NavigationProperty Name="Book" Relationship="BookstoreService.FK_Transaction_Book" FromRole="Transaction" ToRole="Book" />
+                <NavigationProperty Name="Client" Relationship="BookstoreService.FK_Transaction_Client" FromRole="Transaction" ToRole="Client" />
+                <NavigationProperty Name="Supplier" Relationship="BookstoreService.FK_Transaction_Supplier" FromRole="Transaction" ToRole="Supplier" />
+            </EntityType>
+            <EntityType Name="BookAuthor">
+                <Key>
+                    <PropertyRef Name="BookID" />
+                    <PropertyRef Name="AuthorName" />
+                </Key>
+                <Property Name="BookID" Type="Edm.Guid" Nullable="false" />
+                <Property Name="AuthorName" Type="Edm.String" Nullable="false" MaxLength="255" />
+                <NavigationProperty Name="Book" Relationship="BookstoreService.FK_BookAuthor_Book" FromRole="BookAuthor" ToRole="Book" />
+            </EntityType>
+            <EntityType Name="BookGenre">
+                <Key>
+                    <PropertyRef Name="BookID" />
+                    <PropertyRef Name="GenreName" />
+                </Key>
+                <Property Name="BookID" Type="Edm.Guid" Nullable="false" />
+                <Property Name="GenreName" Type="Edm.String" Nullable="false" MaxLength="100" />
+                <NavigationProperty Name="Book" Relationship="BookstoreService.FK_BookGenre_Book" FromRole="BookGenre" ToRole="Book" />
+            </EntityType>
+            <Association Name="FK_Inventory_Book">
+                <End Type="BookstoreService.Book" Role="Book" Multiplicity="1" />
+                <End Type="BookstoreService.Inventory" Role="Inventory" Multiplicity="*" />
+                <ReferentialConstraint>
+                    <Principal Role="Book">
+                        <PropertyRef Name="BookID" />
+                    </Principal>
+                    <Dependent Role="Inventory">
+                        <PropertyRef Name="BookID" />
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="FK_Transaction_Book">
+                <End Type="BookstoreService.Book" Role="Book" Multiplicity="1" />
+                <End Type="BookstoreService.Transaction" Role="Transaction" Multiplicity="*" />
+                <ReferentialConstraint>
+                    <Principal Role="Book">
+                        <PropertyRef Name="BookID" />
+                    </Principal>
+                    <Dependent Role="Transaction">
+                        <PropertyRef Name="BookID" />
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="FK_Transaction_Client">
+                <End Type="BookstoreService.Client" Role="Client" Multiplicity="0..1" />
+                <End Type="BookstoreService.Transaction" Role="Transaction" Multiplicity="*" />
+                <ReferentialConstraint>
+                    <Principal Role="Client">
+                        <PropertyRef Name="ClientID" />
+                    </Principal>
+                    <Dependent Role="Transaction">
+                        <PropertyRef Name="ClientID" />
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="FK_Transaction_Supplier">
+                <End Type="BookstoreService.Supplier" Role="Supplier" Multiplicity="0..1" />
+                <End Type="BookstoreService.Transaction" Role="Transaction" Multiplicity="*" />
+                <ReferentialConstraint>
+                    <Principal Role="Supplier">
+                        <PropertyRef Name="SupplierID" />
+                    </Principal>
+                    <Dependent Role="Transaction">
+                        <PropertyRef Name="SupplierID" />
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="FK_BookAuthor_Book">
+                <End Type="BookstoreService.Book" Role="Book" Multiplicity="1" />
+                <End Type="BookstoreService.BookAuthor" Role="BookAuthor" Multiplicity="*" />
+                <ReferentialConstraint>
+                    <Principal Role="Book">
+                        <PropertyRef Name="BookID" />
+                    </Principal>
+                    <Dependent Role="BookAuthor">
+                        <PropertyRef Name="BookID" />
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <Association Name="FK_BookGenre_Book">
+                <End Type="BookstoreService.Book" Role="Book" Multiplicity="1" />
+                <End Type="BookstoreService.BookGenre" Role="BookGenre" Multiplicity="*" />
+                <ReferentialConstraint>
+                    <Principal Role="Book">
+                        <PropertyRef Name="BookID" />
+                    </Principal>
+                    <Dependent Role="BookGenre">
+                        <PropertyRef Name="BookID" />
+                    </Dependent>
+                </ReferentialConstraint>
+            </Association>
+            <EntityContainer Name="BookstoreServiceEntities" m:IsDefaultEntityContainer="true">
+                <EntitySet Name="Books" EntityType="BookstoreService.Book" />
+                <EntitySet Name="Inventory" EntityType="BookstoreService.Inventory" />
+                <EntitySet Name="Clients" EntityType="BookstoreService.Client" />
+                <EntitySet Name="Suppliers" EntityType="BookstoreService.Supplier" />
+                <EntitySet Name="Transactions" EntityType="BookstoreService.Transaction" />
+                <EntitySet Name="BookAuthors" EntityType="BookstoreService.BookAuthor" />
+                <EntitySet Name="BookGenres" EntityType="BookstoreService.BookGenre" />
+                <AssociationSet Name="FK_Inventory_BookSet" Association="BookstoreService.FK_Inventory_Book">
+                    <End Role="Book" EntitySet="Books" />
+                    <End Role="Inventory" EntitySet="Inventory" />
+                </AssociationSet>
+                <AssociationSet Name="FK_Transaction_BookSet" Association="BookstoreService.FK_Transaction_Book">
+                    <End Role="Book" EntitySet="Books" />
+                    <End Role="Transaction" EntitySet="Transactions" />
+                </AssociationSet>
+                <AssociationSet Name="FK_Transaction_ClientSet" Association="BookstoreService.FK_Transaction_Client">
+                    <End Role="Client" EntitySet="Clients" />
+                    <End Role="Transaction" EntitySet="Transactions" />
+                </AssociationSet>
+                <AssociationSet Name="FK_Transaction_SupplierSet" Association="BookstoreService.FK_Transaction_Supplier">
+                    <End Role="Supplier" EntitySet="Suppliers" />
+                    <End Role="Transaction" EntitySet="Transactions" />
+                </AssociationSet>
+                <AssociationSet Name="FK_BookAuthor_BookSet" Association="BookstoreService.FK_BookAuthor_Book">
+                    <End Role="Book" EntitySet="Books" />
+                    <End Role="BookAuthor" EntitySet="BookAuthors" />
+                </AssociationSet>
+                <AssociationSet Name="FK_BookGenre_BookSet" Association="BookstoreService.FK_BookGenre_Book">
+                    <End Role="Book" EntitySet="Books" />
+                    <End Role="BookGenre" EntitySet="BookGenres" />
+                </AssociationSet>
+            </EntityContainer>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>

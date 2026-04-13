@@ -1,6 +1,54 @@
 <mvc:View controllerName="bookstore.controller.View1"
     xmlns:mvc="sap.ui.core.mvc"
-    xmlns="sap.m">
+    xmlns="sap.m"
+    xmlns:smartTable="sap.ui.comp.smarttable"
+    xmlns:smartFilterBar="sap.ui.comp.smartfilterbar">
     <Page id="page" title="{i18n>title}">
+      <content>
+              <Table
+                id="booksTable"
+                items="{
+                    path: '/Books'
+                }"
+                growing="true"
+                growingScrollToLoad="true">
+
+                <columns>
+                    <Column>
+                        <Text text="Title"/>
+                    </Column>
+                    <Column>
+                        <Text text="ISBN"/>
+                    </Column>
+                    <Column>
+                        <Text text="Publisher"/>
+                    </Column>
+                    <Column>
+                        <Text text="Year"/>
+                    </Column>
+                    <Column>
+                        <Text text="Language"/>
+                    </Column>
+                    <Column>
+                        <Text text="Price (€)"/>
+                    </Column>
+                </columns>
+
+                <items>
+                    <ColumnListItem>
+                        <cells>
+                            <Text text="{Title}"/>
+                            <Text text="{ISBN}"/>
+                            <Text text="{Publisher}"/>
+                            <Text text="{PublicationYear}"/>
+                            <Text text="{Language}"/>
+                            <Text text="{RecommendedRetailPriceEUR}"/>
+                        </cells>
+                    </ColumnListItem>
+                </items>
+
+            </Table>
+        </content>
+      
     </Page>
 </mvc:View>
