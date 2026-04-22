@@ -46,7 +46,7 @@
   "sap.ui5": {
     "flexEnabled": false,
     "dependencies": {
-      "minUI5Version": "1.146.0",
+      "minUI5Version": "1.136.17",
       "libs": {
         "sap.m": {},
         "sap.ui.core": {},
@@ -63,10 +63,10 @@
         "settings": {
           "bundleName": "bookstore.i18n.i18n",
           "supportedLocales": [
-            "",
+            "en",
             "it"
           ],
-          "fallbackLocale": ""
+          "fallbackLocale": "en"
         }
       },
       "": {

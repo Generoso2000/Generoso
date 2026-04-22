@@ -17,15 +17,23 @@
     xmlns:unified="sap.ui.unified"
 >
     <Page title="{i18n>title}">
+	    <headerContent>
+            <Text text="{i18n>viewSelection}" class="sapUiTinyMarginsEnd"/>
+			<CheckBox text="{i18n>showBooks}" selected="{masterView>/isBooksVisible}" />
+            <CheckBox text="{i18n>showInventory}" selected="{masterView>/isInventoryVisible}" />
+            <Button icon="sap-icon://reset" press="onPressResetViewConfiguration"></Button>
+		</headerContent>
         <content>
-            <IconTabBar> <!--Il componente IconTabBar inserisce una tabstrip, cioè una serie di tab-->
+            <IconTabBar
+                 
+                 expandable="false"> <!--Il componente IconTabBar inserisce una tabstrip, cioè una serie di tab-->
                 <items>  <!--Al suo interno il componente ha l'aggregazione items, che contiene i singoli tab-->
                     <!--Ogni Tab del tabstrip è rappresentato da un IconTabFilter, che ha qui la proprietà la key, che lo identifica 
                         tra i vari tab e il campo text che è semplicemente la label del Tab, qui gestita tramite file di localizzazione i18n-->
                     <IconTabFilter 
                         key="books"
                         text="{i18n>booksTableHeader}"
-                        
+                        visible="{masterView>/isBooksVisible}"
                     >
                         <!--La smartFilterBar è un componente capace di fare il binding automatico, cioè di gestire in automatico la connessione
                         ad un certo data source, nel nostro caso l'entità Books come definita nel file metadata.xml-->
@@ -33,6 +41,7 @@
                             id="booksSmartFilterBar"
                             entitySet="Books"
                             persistencyKey="BooksSmartFilterBar"
+                            visible="{masterView>/isBooksVisible}"
                         >
                             <!--Per ogi proprietà che voglio usare come filtro inserisco un controlConfiguration-->
                             <smartFilterBar:controlConfiguration>
@@ -112,7 +121,7 @@
                             header="{i18n>booksTableHeader}"
                             persistencyKey="BooksSmartTable"
                             class="sapUiResponsiveContentPadding"
-                           
+                            visible="{masterView>/isBooksVisible}"
                         >
                             <!--Inserisco una tabella all'interno della SmartTable per poter sovrascrivere il comportamento delle colonne-->
                             <Table
@@ -228,6 +237,149 @@
                                                 number="{RecommendedRetailPriceEUR}"
                                                 unit="EUR"
                                             /> 
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </smartTable:SmartTable>
+                    </IconTabFilter>
+
+                     <IconTabFilter 
+                        key="inventory"
+                        text="{i18n>inventoryTableHeader}"
+                        visible="{masterView>/isInventoryVisible}"
+                    >
+                  
+                        <smartFilterBar:SmartFilterBar
+                            id="inventorySmartFilterBar"
+                            entitySet="Inventory"
+                            persistencyKey="InventorySmartFilterBar"
+                            visible="{masterView>/isInventoryVisible}"
+                        >
+                   
+                            <smartFilterBar:controlConfiguration>
+                                <smartFilterBar:ControlConfiguration
+                                    key="Location"
+                                    label="{i18n>location}"
+                                    visible="true"
+                                    visibleInAdvancedArea="true"
+                                />
+
+                                <smartFilterBar:ControlConfiguration
+                                    key="QuantityOnHand"
+                                    label="{i18n>quantityOnHand}"
+                                    visible="true"
+                                    visibleInAdvancedArea="true"
+                                />
+
+                                <smartFilterBar:ControlConfiguration
+                                    key="ReorderQuantity"
+                                    label="{i18n>reorderQuantity}"
+                                    visible="true"
+                                    visibleInAdvancedArea="true"
+                                />
+                              
+                            </smartFilterBar:controlConfiguration>
+                        </smartFilterBar:SmartFilterBar>
+                        
+                        <smartTable:SmartTable
+                            id="inventorySmartTable"
+                            entitySet="Inventory"
+                            smartFilterId="inventorySmartFilterBar"
+                            tableType="ResponsiveTable"
+                            useVariantManagement="false"
+                            useTablePersonalisation="true"
+                            showRowCount="true"
+                            enableAutoBinding="true"
+                            header="{i18n>inventoryTableHeader}"
+                            persistencyKey="InventorySmartTable"
+                            class="sapUiResponsiveContentPadding"
+                            visible="{masterView>/isInventoryVisible}"
+                            beforeRebindTable="onBeforeRebindInventory"
+                            initiallyVisibleFields="Book/Title"
+                        >
+      
+                            <Table
+                                growing="true"
+                                growingScrollToLoad="true"
+                                sticky="ColumnHeaders"
+                            >
+                                <columns>
+                                    
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"Location","leadingProperty":"Location","sortProperty":"Location","filterProperty":"Location","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="{i18n>location}" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"Book/Title","leadingProperty":"Book/Title","sortProperty":"Book/Title","filterProperty":"Book/Title","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="{i18n>titleBook}" />
+                                    </Column>
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"QuantityOnHand","leadingProperty":"QuantityOnHand","sortProperty":"QuantityOnHand","filterProperty":"QuantityOnHand","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="{i18n>quantityOnHand}" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"ReorderPoint","leadingProperty":"ReorderPoint","sortProperty":"ReorderPoint","filterProperty":"ReorderPoint","type":"numeric"\}'
+                                            />
+                                        </customData>
+                                        <Text text="{i18n>reorderPoint}" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"ReorderQuantity","leadingProperty":"ReorderQuantity","sortProperty":"ReorderQuantity","filterProperty":"ReorderQuantity","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="{i18n>reorderQuantity}" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"LastStockedDate","leadingProperty":"LastStockedDate","sortProperty":"LastStockedDate","filterProperty":"LastStockedDate","type":"DateTime"\}'
+                                            />
+                                        </customData>
+                                        <Text text="{i18n>lastStockedDate}" />
+                                    </Column>
+                                </columns>
+
+                                <items>
+                                    <ColumnListItem>
+                                        <cells>
+                                            <Text text="{Location}" />
+                                            <Text text="{Book/Title}" />                 
+                                            <Text text="{QuantityOnHand}" />
+                                            <Text text="{ReorderPoint}" />
+                                            <Text text="{ReorderQuantity}" />
+                                            <Text text="{   path: 'LastStockedDate',
+                                                            type: 'sap.ui.model.type.Date',
+                                                            formatOptions: {
+                                                                pattern: 'dd/MM/yyyy'
+                                                            }
+                                                        }" />
                                         </cells>
                                     </ColumnListItem>
                                 </items>
