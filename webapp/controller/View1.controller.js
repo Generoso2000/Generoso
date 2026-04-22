@@ -20,8 +20,8 @@
  * 
  * Tutto ciò viene fatto per rispettare il pattern Asynchronous Module Loading.
  * L'ordine degli eventi a runtime è:
- * 1. Il controller viene caricato 
- * 2. Il framework UI5 carica i moduli necessari;
+ * 1. UI5 trova il controller
+ * 1. Il framework UI5 carica i moduli necessari alla sua definizione
  * 3. Li assoccia nello scope del controller ai nomi definiti nella lista parametri
  * 4. Istanzia il controller definito e lo associa al path definito nella funzione extend
  * 5. Associa il modulo così creato alla view.
