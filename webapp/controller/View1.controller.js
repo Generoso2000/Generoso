@@ -56,7 +56,7 @@ sap.ui.define([
             /**
              * Il metodo onInit viene lanciato una sola volta quando il componente viene istanziato:
              * Un utilizzo classico del metodo onInit è quello di bindare la view a dei modelli locali.
-             * Qui ad esempio dichiaro un modello chiamato oModel, composto da un JSON con delle proprietà booleana
+             * Qui ad esempio dichiaro un modello chiamato oModel, composto da un JSON con delle proprietà booleane
              */
             var oModel = new JSONModel({
                 isBooksVisible: true,
