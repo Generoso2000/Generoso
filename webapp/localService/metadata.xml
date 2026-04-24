@@ -188,7 +188,7 @@
                 </ReferentialConstraint>
             </Association>
             <EntityContainer Name="BookstoreServiceEntities" m:IsDefaultEntityContainer="true">
-                <EntitySet Name="Books" EntityType="BookstoreService.Book" />
+                <EntitySet Na   " EntityType="BookstoreService.Book" />
                 <EntitySet Name="Inventory" EntityType="BookstoreService.Inventory" />
                 <EntitySet Name="Clients" EntityType="BookstoreService.Client" />
                 <EntitySet Name="Suppliers" EntityType="BookstoreService.Supplier" />

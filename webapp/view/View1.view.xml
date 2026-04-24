@@ -23,6 +23,8 @@
             <CheckBox text="{i18n>showInventory}" selected="{masterView>/isInventoryVisible}" />
             <Button icon="sap-icon://reset" press="onPressResetViewConfiguration"></Button>
 		</headerContent>
+
+        <!-- modello -> a comandare la check box / ma anche la check box a cambiare il modello-->
         <content>
             <IconTabBar
                  

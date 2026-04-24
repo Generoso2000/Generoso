@@ -35,7 +35,7 @@
 
 sap.ui.define([
     "sap/ui/core/mvc/Controller",
-    "sap/ui/model/json/JSONModel"
+    "sap/ui/model/json/JSONModel",
 ], (Controller, JSONModel) => {
     "use strict"; /**questo dice che questo controller lavora in modalità strict
                    * Va necessariamente come prima istruzione.
@@ -60,9 +60,14 @@ sap.ui.define([
              */
             var oModel = new JSONModel({
                 isBooksVisible: true,
-                isInventoryVisible: true
+                isInventoryVisible: true,
+                branch : "Branch B"
             }); 
             
+            var oComboBox = new JSONModel({
+                branches : [ "Branch A", "Branch B"]
+            })
+
             /**
              * E poi lo collego alla view tramite il metodo setModel assegnandogli il nome
              * "masterView" -> questo fa si che le proprietà del modello sono accessibili dalla view
@@ -73,6 +78,7 @@ sap.ui.define([
              * componenti.
              */
             this.getView().setModel(oModel, "masterView");
+            this.getView().setModel(oComboBox, "branchesModel");
         },
 
         onBeforeRendering() {
@@ -96,6 +102,7 @@ sap.ui.define([
              * Ma perché dovrei modificare il componente dopo il renderizzamento? Perché qui sono sicuro che tutti
              * i suoi sotto componenti esistono, che sono cioè accessibili dalla view.
              */
+
         },
 
         onExit(){
@@ -119,6 +126,8 @@ sap.ui.define([
              */
             var mBindingParams = oEvent.getParameter("bindingParams");
 
+            var oModel = this.getView().getModel("masterView");
+
             
             /**
              * Aggiungo il parametro "expand", questo parametro contiene una lista di NavigationProperties,
@@ -133,6 +142,10 @@ sap.ui.define([
             if (!mBindingParams.sorter) {
                 mBindingParams.sorter = [];
             }
+
+            mBindingParams.filters.push(
+                 new sap.ui.model.Filter("Location", "EQ",oModel.getProperty("/branch")));
+
             mBindingParams.sorter.push(oSorter);
         },
 
