@@ -17,22 +17,34 @@
     xmlns:unified="sap.ui.unified"
 >
     <Page title="{i18n>title}">
-	    <headerContent>
-            <Text text="{i18n>viewSelection}" class="sapUiTinyMarginsEnd"/>
-			<CheckBox text="{i18n>showBooks}" selected="{masterView>/isBooksVisible}" />
-            <CheckBox text="{i18n>showInventory}" selected="{masterView>/isInventoryVisible}" />
-            <Button icon="sap-icon://reset" press="onPressResetViewConfiguration"></Button>
-		</headerContent>
+        <headerContent>
+            <Text
+                text="{i18n>viewSelection}"
+                class="sapUiTinyMarginsEnd"
+            />
+            <CheckBox
+                text="{i18n>showBooks}"
+                selected="{masterView>/isBooksVisible}"
+            />
+            <CheckBox
+                text="{i18n>showInventory}"
+                selected="{masterView>/isInventoryVisible}"
+            />
+            <Button
+                icon="sap-icon://reset"
+                press="onPressResetViewConfiguration"
+            />
+        </headerContent>
 
         <!-- modello -> a comandare la check box / ma anche la check box a cambiare il modello-->
         <content>
-            <IconTabBar
-                 
-                 expandable="false"> <!--Il componente IconTabBar inserisce una tabstrip, cioè una serie di tab-->
-                <items>  <!--Al suo interno il componente ha l'aggregazione items, che contiene i singoli tab-->
+            <IconTabBar expandable="false">
+                <!--Il componente IconTabBar inserisce una tabstrip, cioè una serie di tab-->
+                <items>
+                    <!--Al suo interno il componente ha l'aggregazione items, che contiene i singoli tab-->
                     <!--Ogni Tab del tabstrip è rappresentato da un IconTabFilter, che ha qui la proprietà la key, che lo identifica 
                         tra i vari tab e il campo text che è semplicemente la label del Tab, qui gestita tramite file di localizzazione i18n-->
-                    <IconTabFilter 
+                    <IconTabFilter
                         key="books"
                         text="{i18n>booksTableHeader}"
                         visible="{masterView>/isBooksVisible}"
@@ -74,7 +86,7 @@
                                     visible="true"
                                     visibleInAdvancedArea="true"
                                 >
-                                <!--Per il campo anno di pubblicazione, che è una data del tipo AAAA0101, inserisco anche un controllo custom
+                                    <!--Per il campo anno di pubblicazione, che è una data del tipo AAAA0101, inserisco anche un controllo custom
                                     per mostrare solo l'anno-->
                                     <smartFilterBar:customControl>
                                         <DatePicker
@@ -107,7 +119,7 @@
                                 />
                             </smartFilterBar:controlConfiguration>
                         </smartFilterBar:SmartFilterBar>
-                        
+
                         <!--La smartTable è un componente capace di fare il binding automatico, cioè di gestire in automatico la connessione
                         ad un certo data source, nel nostro caso l'entità Books come definita nel file metadata.xml.
                         E' collegata tramite la proprietà smartFilterId alla smartFilterBar che ho definito sopra-->
@@ -132,10 +144,10 @@
                                 sticky="ColumnHeaders"
                             >
                                 <columns>
-                                <!--L'oggetto Table possiede un aggregazione colonne per definire le singole colonne-->
+                                    <!--L'oggetto Table possiede un aggregazione colonne per definire le singole colonne-->
                                     <Column>
                                         <customData>
-                                        <!--Ad ogni colonna associo un tag CustomData definito da una coppia chiave/valore
+                                            <!--Ad ogni colonna associo un tag CustomData definito da una coppia chiave/valore
                                             La chiave è sempre p13nData, che è il nome di default del risultato di una chiamata GET, mentre
                                             il value a sua volta ha la proprietà columnKey che l'identifica all'interno delle proprietà dell'entità-->
                                             <core:CustomData
@@ -218,7 +230,7 @@
                                 </columns>
 
                                 <items>
-                                <!--L'aggregazione Items corrisponde alle istanze degli oggetti di questa tabella, cioè se sopra dico guarda
+                                    <!--L'aggregazione Items corrisponde alle istanze degli oggetti di questa tabella, cioè se sopra dico guarda
                                 le colonne sono fatte così, qui dico le righe sono fatte così. La definizione è posizionale, cioè cella1 colonna1 etc. etc. -->
                                     <ColumnListItem>
                                         <cells>
@@ -227,18 +239,20 @@
                                             <Text text="{Subtitle}" />
                                             <Text text="{Publisher}" />
                                             <!--Gestisco in maniera particolare l'anno di pubblicazione, sempre per mostrare solo l'anno-->
-                                            <Text text="{   path: 'PublicationYear',
+                                            <Text
+                                                text="{   path: 'PublicationYear',
                                                             type: 'sap.ui.model.type.Date',
                                                             formatOptions: {
                                                                 pattern: 'yyyy'
                                                             }
-                                                        }" />
+                                                        }"
+                                            />
                                             <Text text="{Language}" />
                                             <Text text="{Pages}" />
                                             <ObjectNumber
                                                 number="{RecommendedRetailPriceEUR}"
                                                 unit="EUR"
-                                            /> 
+                                            />
                                         </cells>
                                     </ColumnListItem>
                                 </items>
@@ -246,19 +260,17 @@
                         </smartTable:SmartTable>
                     </IconTabFilter>
 
-                     <IconTabFilter 
+                    <IconTabFilter
                         key="inventory"
                         text="{i18n>inventoryTableHeader}"
                         visible="{masterView>/isInventoryVisible}"
                     >
-                  
                         <smartFilterBar:SmartFilterBar
                             id="inventorySmartFilterBar"
                             entitySet="Inventory"
                             persistencyKey="InventorySmartFilterBar"
                             visible="{masterView>/isInventoryVisible}"
                         >
-                   
                             <smartFilterBar:controlConfiguration>
                                 <smartFilterBar:ControlConfiguration
                                     key="Location"
@@ -280,10 +292,9 @@
                                     visible="true"
                                     visibleInAdvancedArea="true"
                                 />
-                              
                             </smartFilterBar:controlConfiguration>
                         </smartFilterBar:SmartFilterBar>
-                        
+
                         <smartTable:SmartTable
                             id="inventorySmartTable"
                             entitySet="Inventory"
@@ -300,14 +311,12 @@
                             beforeRebindTable="onBeforeRebindInventory"
                             initiallyVisibleFields="Book/Title"
                         >
-      
                             <Table
                                 growing="true"
                                 growingScrollToLoad="true"
                                 sticky="ColumnHeaders"
                             >
                                 <columns>
-                                    
                                     <Column>
                                         <customData>
                                             <core:CustomData
@@ -372,16 +381,276 @@
                                     <ColumnListItem>
                                         <cells>
                                             <Text text="{Location}" />
-                                            <Text text="{Book/Title}" />                 
+                                            <Text text="{Book/Title}" />
                                             <Text text="{QuantityOnHand}" />
                                             <Text text="{ReorderPoint}" />
                                             <Text text="{ReorderQuantity}" />
-                                            <Text text="{   path: 'LastStockedDate',
+                                            <Text
+                                                text="{   path: 'LastStockedDate',
                                                             type: 'sap.ui.model.type.Date',
                                                             formatOptions: {
                                                                 pattern: 'dd/MM/yyyy'
                                                             }
-                                                        }" />
+                                                        }"
+                                            />
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </smartTable:SmartTable>
+                    </IconTabFilter>
+                    <IconTabFilter
+                        key="Inventory"
+                        text="Inventario"
+                    >
+                        <smartTable:SmartTable
+                            id="InventorySmartTable"
+                            entitySet="Inventory"
+                            tableType="ResponsiveTable"
+                            useVariantManagement="false"
+                            useTablePersonalisation="true"
+                            showRowCount="true"
+                            enableAutoBinding="true"
+                            header="Inventario"
+                            class="sapUiResponsiveContentPadding"
+                        >
+                            <Table
+                                growing="true"
+                                growingScrollToLoad="true"
+                                sticky="ColumnHeaders"
+                            >
+                                <columns>
+                                    <!--L'oggetto Table possiede un aggregazione colonne per definire le singole colonne-->
+                                    <Column>
+                                        <customData>
+                                            <!--Ad ogni colonna associo un tag CustomData definito da una coppia chiave/valore
+                                            La chiave è sempre p13nData, che è il nome di default del risultato di una chiamata GET, mentre
+                                            il value a sua volta ha la proprietà columnKey che l'identifica all'interno delle proprietà dell'entità-->
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"InventoryID","leadingProperty":"InventoryID","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="InventoryID" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"BookID","leadingProperty":"BookID","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="BookID" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"Location","leadingProperty":"Location","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="Location" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"QuantityOnHand","leadingProperty":"QuantityOnHand","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="QuantityOnHand" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"ReorderPoint","leadingProperty":"ReorderPoint","type":"numeric"\}'
+                                            />
+                                        </customData>
+                                        <Text text="ReorderPoint" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"ReorderQuantity","leadingProperty":"ReorderQuantity","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="ReorderQuantity" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"LastStockedDate","leadingProperty":"LastStockedDate","type":"numeric"\}'
+                                            />
+                                        </customData>
+                                        <Text text="LastStockedDate" />
+                                    </Column>
+
+                                    <Column hAlign="End">
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"RecommendedRetailPriceEUR","leadingProperty":"RecommendedRetailPriceEUR","sortProperty":"RecommendedRetailPriceEUR","filterProperty":"RecommendedRetailPriceEUR","type":"numeric"\}'
+                                            />
+                                        </customData>
+                                        <Text text="{i18n>price}" />
+                                    </Column>
+                                </columns>
+                                <items>
+                                    <!--L'aggregazione Items corrisponde alle istanze degli oggetti di questa tabella, cioè se sopra dico guarda
+                                 le colonne sono fatte così, qui dico le righe sono fatte così. La definizione è posizionale, cioè cella1 colonna1 etc. etc. -->
+                                    <ColumnListItem>
+                                        <cells>
+                                            <Text text="{InventoryID}" />
+                                            <Text text="{BookID}" />
+                                            <Text text="{Location}" />
+                                            <Text text="{QuantityOnHand}" />
+                                            <Text text="{ReorderPoint}" />
+                                            <Text text="{ReorderQuantity}" />
+                                            <Text text="{LastStockedDate}" />
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </smartTable:SmartTable>
+                    </IconTabFilter>
+                    <IconTabFilter
+                        key="Clients"
+                        text="Clienti"
+                    >
+                        <smartTable:SmartTable
+                            id="ClientIDSmartTable"
+                            entitySet="Clients"
+                            tableType="ResponsiveTable"
+                            useVariantManagement="false"
+                            useTablePersonalisation="true"
+                            showRowCount="true"
+                            enableAutoBinding="true"
+                            header="Clienti"
+                            class="sapUiResponsiveContentPadding"
+                        >
+                            <Table
+                                growing="true"
+                                growingScrollToLoad="true"
+                                sticky="ColumnHeaders"
+                            >
+                                <columns>
+                                    <!--L'oggetto Table possiede un aggregazione colonne per definire le singole colonne-->
+                                    <Column>
+                                        <customData>
+                                            <!--Ad ogni colonna associo un tag CustomData definito da una coppia chiave/valore
+                                            La chiave è sempre p13nData, che è il nome di default del risultato di una chiamata GET, mentre
+                                            il value a sua volta ha la proprietà columnKey che l'identifica all'interno delle proprietà dell'entità-->
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"ClientID","leadingProperty":"ClientID","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="ClientID" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"FirstName","leadingProperty":"FirstName","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="FirstName" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"LastName","leadingProperty":"LastName","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="LastName" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"Email","leadingProperty":"Email","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="Email" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"Phone","leadingProperty":"Phone","type":"numeric"\}'
+                                            />
+                                        </customData>
+                                        <Text text="Phone" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"Address","leadingProperty":"Address","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="Address" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"LoyaltyMember","leadingProperty":"LoyaltyMember","type":"numeric"\}'
+                                            />
+                                        </customData>
+                                        <Text text="LoyaltyMember" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"JoinDate","leadingProperty":"JoinDate","type":"DateTime"\}'
+                                            />
+                                        </customData>
+                                        <Text text="JoinDate" />
+                                    </Column>
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"TotalSpentEUR","leadingProperty":"TotalSpentEUR","type":"Decimal"\}'
+                                            />
+                                        </customData>
+                                        <Text text="TotalSpentEUR" />
+                                    </Column>
+                                </columns>
+
+                                <items>
+                                    <!--L'aggregazione Items corrisponde alle istanze degli oggetti di questa tabella, cioè se sopra dico guarda
+                                 le colonne sono fatte così, qui dico le righe sono fatte così. La definizione è posizionale, cioè cella1 colonna1 etc. etc. -->
+                                    <ColumnListItem>
+                                        <cells>
+                                            <Text text="{ClientID}" />
+                                            <Text text="{FirstName}" />
+                                            <Text text="{LastName}" />
+                                            <Text text="{Email}" />
+                                            <Text text="{Phone}" />
+                                            <Text text="{Address}" />
+                                            <Text text="{LoyaltyMember}" />
+                                            <Text text="{JoinDate}" />
+                                            <Text text="{TotalSpentEUR}" />
                                         </cells>
                                     </ColumnListItem>
                                 </items>
