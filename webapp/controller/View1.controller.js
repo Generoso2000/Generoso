@@ -76,7 +76,7 @@ sap.ui.define([
              * componenti.
              */
             this.getView().setModel(oModel, "masterView");
-            this.getView().setModel(oComboBox, "branchesModel");
+
         },
 
         onBeforeRendering() {
