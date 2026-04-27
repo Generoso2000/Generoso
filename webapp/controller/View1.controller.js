@@ -79,6 +79,7 @@ sap.ui.define([
              */
             this.getView().setModel(oModel, "masterView");
             this.getView().setModel(oBranchesModel, "branchSelectionOptions");
+            
         },
 
         onBeforeRendering() {
