@@ -971,10 +971,325 @@
                                             <Text text="{LastName}" />
                                             <Text text="{Email}" />
                                             <Text text="{Phone}" />
-                                            <Text text="{Address}" />
+                                            <Text
+                                                text="{Address/Street}, {Address/City}"
+                                            />
                                             <Text text="{LoyaltyMember}" />
                                             <Text text="{JoinDate}" />
                                             <Text text="{TotalSpentEUR}" />
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </smartTable:SmartTable>
+                    </IconTabFilter>
+
+                    <IconTabFilter
+                        key="SupplierID"
+                        text="Supplier"
+                    >
+                        <smartTable:SmartTable
+                            id="SupplierID"
+                            entitySet="Suppliers"
+                            tableType="ResponsiveTable"
+                            useVariantManagement="false"
+                            useTablePersonalisation="true"
+                            showRowCount="true"
+                            enableAutoBinding="true"
+                            header="Supplier"
+                            class="sapUiResponsiveContentPadding"
+                        >
+                            <Table
+                                growing="true"
+                                growingScrollToLoad="true"
+                                sticky="ColumnHeaders"
+                            >
+                                <columns>
+                                    <!--L'oggetto Table possiede un aggregazione colonne per definire le singole colonne-->
+                                    <Column>
+                                        <customData>
+                                            <!--Ad ogni colonna associo un tag CustomData definito da una coppia chiave/valore
+                                            La chiave è sempre p13nData, che è il nome di default del risultato di una chiamata GET, mentre
+                                            il value a sua volta ha la proprietà columnKey che l'identifica all'interno delle proprietà dell'entità-->
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"SupplierID","leadingProperty":"SupplierID","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="SupplierID" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"Name","leadingProperty":"Name","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="FirstName" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"ContactName","leadingProperty":"ContactName","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="LastName" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"Phone","leadingProperty":"Phone","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="Email" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"Email","leadingProperty":"Email","type":"numeric"\}'
+                                            />
+                                        </customData>
+                                        <Text text="Phone" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"Address","leadingProperty":"Address","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="Address" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"LeadTimeDays","leadingProperty":"LeadTimeDays","type":"numeric"\}'
+                                            />
+                                        </customData>
+                                        <Text text="LeadTimeDays" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"MinOrderQty","leadingProperty":"MinOrderQty","type":"DateTime"\}'
+                                            />
+                                        </customData>
+                                        <Text text="MinOrderQty" />
+                                    </Column>
+                                </columns>
+
+                                <items>
+                                    <!--L'aggregazione Items corrisponde alle istanze degli oggetti di questa tabella, cioè se sopra dico guarda
+                                 le colonne sono fatte così, qui dico le righe sono fatte così. La definizione è posizionale, cioè cella1 colonna1 etc. etc. -->
+                                    <ColumnListItem>
+                                        <cells>
+                                            <Text text="{SupplierID}" />
+                                            <Text text="{Name}" />
+                                            <Text text="{ContactName}" />
+                                            <Text text="{Phone}" />
+                                            <Text text="{Email}" />
+                                            <Text
+                                                text="{Address/Street}, {Address/City}"
+                                            />
+                                            <Text text="{LeadTimeDays}" />
+                                            <Text text="{MinOrderQty}" />
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </smartTable:SmartTable>
+                    </IconTabFilter>
+                    <IconTabFilter
+                        key="TransactionID"
+                        text="Transaction"
+                    >
+                        <smartTable:SmartTable
+                            id="TransactionID"
+                            entitySet="Transactions"
+                            tableType="ResponsiveTable"
+                            useVariantManagement="false"
+                            useTablePersonalisation="true"
+                            showRowCount="true"
+                            enableAutoBinding="true"
+                            header="Transaction"
+                            class="sapUiResponsiveContentPadding"
+                        >
+                            <Table
+                                growing="true"
+                                growingScrollToLoad="true"
+                                sticky="ColumnHeaders"
+                            >
+                                <columns>
+                                    <!--L'oggetto Table possiede un aggregazione colonne per definire le singole colonne-->
+                                    <Column>
+                                        <customData>
+                                            <!--Ad ogni colonna associo un tag CustomData definito da una coppia chiave/valore
+                                            La chiave è sempre p13nData, che è il nome di default del risultato di una chiamata GET, mentre
+                                            il value a sua volta ha la proprietà columnKey che l'identifica all'interno delle proprietà dell'entità-->
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"TransactionID","leadingProperty":"TransactionID","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="TransactionID" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"TransactionType","leadingProperty":"TransactionType","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="TransactionType" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"Date","leadingProperty":"Date","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="Date" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"BookID","leadingProperty":"PhonBookIDe","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="BookID" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"Quantity","leadingProperty":"Quantity","type":"numeric"\}'
+                                            />
+                                        </customData>
+                                        <Text text="Quantity" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"UnitPriceEUR","leadingProperty":"UnitPriceEUR","type":"string"\}'
+                                            />
+                                        </customData>
+                                        <Text text="UnitPriceEUR" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"TotalAmountEUR","leadingProperty":"TotalAmountEUR","type":"numeric"\}'
+                                            />
+                                        </customData>
+                                        <Text text="TotalAmountEUR" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"ClientID","leadingProperty":"ClientID","type":"DateTime"\}'
+                                            />
+                                        </customData>
+                                        <Text text="ClientID" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"SupplierID","leadingProperty":"SupplierID","type":"DateTime"\}'
+                                            />
+                                        </customData>
+                                        <Text text="SupplierID" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"PaymentMethod","leadingProperty":"PaymentMethod","type":"DateTime"\}'
+                                            />
+                                        </customData>
+                                        <Text text="PaymentMethod" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"DiscountPct","leadingProperty":"DiscountPct","type":"DateTime"\}'
+                                            />
+                                        </customData>
+                                        <Text text="DiscountPct" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"TaxAmountEUR","leadingProperty":"TaxAmountEUR","type":"DateTime"\}'
+                                            />
+                                        </customData>
+                                        <Text text="TaxAmountEUR" />
+                                    </Column>
+
+                                    <Column>
+                                        <customData>
+                                            <core:CustomData
+                                                key="p13nData"
+                                                value='\{"columnKey":"InvoiceNumber","leadingProperty":"InvoiceNumber","type":"DateTime"\}'
+                                            />
+                                        </customData>
+                                        <Text text="InvoiceNumber" />
+                                    </Column>
+                                </columns>
+
+                                <items>
+                                    <!--L'aggregazione Items corrisponde alle istanze degli oggetti di questa tabella, cioè se sopra dico guarda
+                                 le colonne sono fatte così, qui dico le righe sono fatte così. La definizione è posizionale, cioè cella1 colonna1 etc. etc. -->
+                                    <ColumnListItem>
+                                        <cells>
+                                            <Text text="{TransactionID}" />
+                                            <Text text="{TransactionType}" />
+                                            <Text text="{Date}" />
+                                            <Text text="{BookID}" />
+                                            <Text text="{Quantity}" />
+                                            <Text text="{UnitPriceEUR}" />
+                                            <Text text="{TotalAmountEUR}" />
+                                            <Text text="{ClientID}" />
+                                            <Text text="{SupplierID}" />
+                                            <Text text="{PaymentMethod}" />
+                                            <Text text="{ClDiscount}" />
+                                            <Text text="{TaxAmountEUR}" />
+                                            <Text text="{InvoiceNumber}" />
+                                            <Text
+                                                text="{Address/Street}, {Address/City}"
+                                            />
+                                            <Text text="{LeadTimeDays}" />
+                                            <Text text="{MinOrderQty}" />
                                         </cells>
                                     </ColumnListItem>
                                 </items>
