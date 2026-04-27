@@ -64,9 +64,7 @@ sap.ui.define([
                 branch : "Branch B"
             }); 
             
-            var oComboBox = new JSONModel({
-                branches : [ "Branch A", "Branch B"]
-            })
+ 
 
             /**
              * E poi lo collego alla view tramite il metodo setModel assegnandogli il nome
