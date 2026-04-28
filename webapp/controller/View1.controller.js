@@ -68,6 +68,15 @@ sap.ui.define([
             /**Creo un modello locale compatibile con gli Item di una ComboBox */
             var oBranchesModel = Models.createBranchesModel();
  
+                isBooksVisible: true,
+                isInventoryVisible: true,
+                branch : "Branch B",
+                //Modello per combobox di tab transaction per differenziare il supplierid
+           
+                isSupplierIDVisible: false,
+                isClientIDVisible: false,
+            }); 
+
             /**
              * E poi lo collego alla view tramite il metodo setModel assegnandogli il nome
              * "masterView" -> questo fa si che le proprietà del modello sono accessibili dalla view
@@ -78,9 +87,39 @@ sap.ui.define([
              * componenti.
              */
             this.getView().setModel(oModel, "masterView");
-            this.getView().setModel(oBranchesModel, "branchSelectionOptions");
             
         },
+        
+       onSelectClientID: function () {
+    const oSmartTable = this.byId("TransactionIDSmartTable");
+    oSmartTable.rebindTable();
+},
+onSelectSupplierID: function () {
+    const oSmartTable = this.byId("TransactionIDSmartTable");
+    oSmartTable.rebindTable();
+},
+        
+        formatterCampo: function (oRow) {
+    const oModel = this.getView().getModel("masterView");
+
+    const bClient = oModel.getProperty("/isClientIDVisible");
+    const bSupplier = oModel.getProperty("/isSupplierIDVisible");
+
+    // Priorità chiara
+    if (bSupplier && !bClient) {
+        return oRow.SupplierID;
+    }
+
+    if (bClient && !bSupplier) {
+        return oRow.ClientID;
+    }
+
+    // Se entrambi o nessuno → vuoto (oppure testo custom)
+    return "";
+},
+
+
+
 
         onBeforeRendering() {
             /**
