@@ -676,18 +676,22 @@
                             enableAutoBinding="true"
                             header="Transazione"
                             class="sapUiResponsiveContentPadding"
+                            beforeRebindTable="onBeforeRebindTransaction"
                         >
-                            <CheckBox
-                                text="Purchase"
-                                selected="{masterView>/isSupplierIDVisible}"
-                                select="onSelectSupplierID"
-                            />
-                            <CheckBox
-                                text="Sale"
-                                selected="{masterView>/isClientIDVisible}"
-                                select="onSelectClientID"
-                                
-                            />
+                            <ComboBox
+                                selectedKey="{masterView>/TransactionType}"
+                                selectionChange=".onChangeTransactionType"
+                            >
+                               
+                                <core:Item
+                                    key="sale"
+                                    text="SALE"
+                                />
+                                <core:Item
+                                    key="purchase"
+                                    text="PURCHASE"
+                                />
+                            </ComboBox>
 
                             <Table
                                 growing="true"
@@ -829,10 +833,6 @@
                                         </customData>
                                         <Text text="InvoiceNumber" />
                                     </Column>
-
-                                    <Column>
-                                        <Text text="Campo Dinamico" />
-                                    </Column>
                                 </columns>
                                 <items>
                                     <!--L'aggregazione Items corrisponde alle istanze degli oggetti di questa tabella, cioè se sopra dico guarda
@@ -840,9 +840,7 @@
                                     <ColumnListItem>
                                         <cells>
                                             <Text text="{TransactionID}" />
-                                            <Text
-                                                text="{TransactionType}"
-                                            />
+                                            <Text text="{TransactionType}" />
                                             <Text text="{Date}" />
                                             <Text text="{BookID}" />
                                             <Text text="{Quantity}" />
