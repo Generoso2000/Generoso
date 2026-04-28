@@ -70,11 +70,15 @@ sap.ui.define([
  
                 isBooksVisible: true,
                 isInventoryVisible: true,
-                branch : "Branch B",
+                branch : "Branch A",
                 //Modello per combobox di tab transaction per differenziare il supplierid
-           
                 isSupplierIDVisible: false,
                 isClientIDVisible: false,
+                //Modello per combobox per colonna 
+                isPurchase: false,
+                isSale: false,
+                TransactionType: "sale"
+
             }); 
 
             /**
@@ -95,6 +99,10 @@ sap.ui.define([
     oSmartTable.rebindTable();
 },
 onSelectSupplierID: function () {
+    const oSmartTable = this.byId("TransactionIDSmartTable");
+    oSmartTable.rebindTable();
+},
+ onSelectSale: function () {
     const oSmartTable = this.byId("TransactionIDSmartTable");
     oSmartTable.rebindTable();
 },
@@ -188,6 +196,14 @@ onSelectSupplierID: function () {
                 new sap.ui.model.Filter("Location", "EQ",oModel.getProperty("/branch")));
             }
             mBindingParams.sorter.push(oSorter);
+        },
+
+        onBeforeRebindTransaction(oEvent){
+            var oModel = this.getView().getModel("masterView");
+            var mBindingParams = oEvent.getParameter("bindingParams");
+            mBindingParams.filters.push(
+                new sap.ui.model.Filter("TransactionType", "EQ",oModel.getProperty("/TransactionType"))
+            )
         },
 
         onPressResetViewConfiguration(oEvent){
