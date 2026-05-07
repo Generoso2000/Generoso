@@ -209,7 +209,8 @@ sap.ui.define([
             /**
              * Il path viene creato tramite il metodo createKey, qui gli viene
              * passata l'entità a cui voglio navigare "/Books" e un JSON contenente
-             * la sua chiave, che in questo caso è composto dal solo BookID
+             * la sua chiave, che in questo caso è composto dal solo BookID.
+             * In questo modo creo il target della navigazione.
              */
             var path = oDataModel.createKey("/Books", {
                 BookID: obj.BookID,
@@ -225,7 +226,9 @@ sap.ui.define([
              * definiti nel manifest, nel caso BookDetail. Anche qui devo 
              * specificare i parametri definiti. Nel manifest ho definito 
              * il path di navigazione come Book{BookID}, si aspetta quindi un solo
-             * parametro BookID, passato anche qui come oggetto.
+             * parametro BookID. Qui non sto passando il valore di BookID, ma il
+             * path di BookID, cioè la parte successiva dell'url creato 
+             * sopra.
              */
             oRouter.navTo("BookDetail", {
                 BookID: path.substring("/Books".length)

@@ -35,14 +35,36 @@ sap.ui.define([
         },
 
         _onObjectMatched(oEvent) {
-
-            var that = this;
+            /**
+             * Sull'object matched mi recupero il parametro BookID, cioè
+             * il path a cui sto navigando
+             */
+            var that = this;//con questa istruzione inserisco nella variabile
+                            //that questo controller.
             var sObjectId = oEvent.getParameter("arguments").BookID;
 
- 
+            /**
+             * Qui chiamo il metodo read del mio modello dati. 
+             * il metodo prende due argomenti il path che voglio leggere
+             * e un oggetto complesso, composto da due proprietà success e
+             * error. success e error altro non sono che due funzioni, che a loro
+             * volta vengono registrate in questa chiamata read specifica come handler
+             * dell'errore o della corretta esecuzione. Se la chiamata di lettura
+             * va bene allora l'esecuzione continuerà con il success, altrimenti 
+             * entrerà nel ramo error.
+             */
             this.getView().getModel().read("/Books" + sObjectId,                
                 {   
                     success: function (oObject) {
+                        /**
+                         * All'interno di queste funzioni non avete disponibile il this!
+                         * il this rappresenta il contesto di esecuzione, che però non 
+                         * è questo controller, ma è il contesto di esecuzione dell'handler
+                         * della chiamata OData. Questa funzione vede però ancora le variabili
+                         * definite all'interno di questo metodo, ergo possiamo accedere ai metodi
+                         * del controller tramite la variabile that impostata sopra.
+                         * Se trovo i dati chiamo il metodo _bindView.
+                         */
                         that._bindView("/Books" + sObjectId);
 
                     }, error: function (error) {
@@ -53,8 +75,16 @@ sap.ui.define([
 
 
         _bindView(sObjectPath) {
+            /**
+             * Prima ripulisco il binding 
+             */
             this._unbindView();
 
+            /**
+             * Dopodiche recuperò la view e associo il path
+             * della risorsa tramite il metodo bindElement. La mia 
+             * view di dettaglio e ora collegata al libro specifico.
+             */
             this.getView().bindElement({
                 path: sObjectPath,
                 events: {
@@ -69,6 +99,10 @@ sap.ui.define([
         },
 
         _unbindView: function () {
+            /**
+             * L'unbindView forza la pulizia del binding associando la view
+             * alla risorsa inesistente /NONE
+             */
             this.getView().bindElement("/NONE");
         },
 
