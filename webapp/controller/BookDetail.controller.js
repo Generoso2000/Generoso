@@ -55,6 +55,14 @@ sap.ui.define([
              */
             this.getView().getModel().read("/Books" + sObjectId,                
                 {   
+                    /**
+                     * Posso manipolare la chiamata tramite il parametro
+                     * urlParameters, qui gli sto dicendo di espandare l'estrazione
+                     * all'entità "Authors" tramite il parametro $expand
+                     */
+                    urlParameters:{
+                        "$expand": "Authors"
+                    },
                     success: function (oObject) {
                         /**
                          * All'interno di queste funzioni non avete disponibile il this!
