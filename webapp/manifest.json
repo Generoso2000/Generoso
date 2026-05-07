@@ -103,12 +103,23 @@
           "target": [
             "TargetView1"
           ]
+        },
+        {
+          "name": "BookDetail",
+          "pattern": "Book(id={BookID})",
+          "target": [
+              "TargetBookDetail"
+          ]
         }
       ],
       "targets": {
         "TargetView1": {
           "id": "View1",
           "name": "View1"
+        },
+        "TargetBookDetail": {
+            "id": "BookDetail",
+            "name": "BookDetail"
         }
       }
     },

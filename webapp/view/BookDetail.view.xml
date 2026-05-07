@@ -1,0 +1,84 @@
+<!--A livello di questo tag inserisco il nome del Controller->
+    Questo significa che questa pagina è controllata dalla classe
+    bookstore.controller.View1.js 
+    Inserisco le dipendenze.
+    La riga xmlns:smartTable="sap.ui.comp.smarttable"
+    significa che tutti i tag definiti da quel componente per questo
+    file sono figli del collettore smartTable, infatti più avanti
+    la smartTable viene inserita come smartTable:smartTable
+-->
+<mvc:View
+    controllerName="bookstore.controller.BookDetail"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:smartTable="sap.ui.comp.smarttable"
+    xmlns:smartFilterBar="sap.ui.comp.smartfilterbar"
+    xmlns:smartForm="sap.ui.comp.smartform"
+    xmlns:smartField="sap.ui.comp.smartfield"
+    xmlns:core="sap.ui.core"
+    xmlns:unified="sap.ui.unified"
+>
+    <Page title="{i18n>bookInformation} ">
+        <content>
+            <smartForm:SmartForm
+                id="bookSmartForm"
+                editable="false"
+                title="{Title}"
+            >
+                <smartForm:Group>
+                    <smartForm:GroupElement>
+                        <Label text="{i18n>isbn}" />
+                        <smartField:SmartField value="{ISBN}" />
+                    </smartForm:GroupElement>
+
+                    <smartForm:GroupElement>
+                        <Label text="{i18n>subtitle}" />
+                        <smartField:SmartField value="{Subtitle}" />
+                    </smartForm:GroupElement>
+
+                    <smartForm:GroupElement>
+                        <Label text="{i18n>language}" />
+                        <smartField:SmartField value="{Language}" />
+                    </smartForm:GroupElement>
+                </smartForm:Group>
+
+                <smartForm:Group>
+                    <smartForm:GroupElement>
+                        <Label text="{i18n>publisher}" />
+                        <smartField:SmartField value="{Publisher}" />
+                    </smartForm:GroupElement>
+
+                    <smartForm:GroupElement>
+                        <Label text="{i18n>publicationYearShort}" />
+                        <smartField:SmartField
+                            value="{  path: 'PublicationYear',
+                                                            type: 'sap.ui.model.type.Date',
+                                                            formatOptions: {
+                                                                pattern: 'yyyy'
+                                                            }}"
+                        />
+                    </smartForm:GroupElement>
+
+                    <smartForm:GroupElement>
+                        <Label text="{i18n>pages}" />
+                        <smartField:SmartField value="{Pages}" />
+                    </smartForm:GroupElement>
+                </smartForm:Group>
+
+                <smartForm:Group>
+                    <smartForm:GroupElement>
+                        <Label text="{i18n>reccomendedPrice}" />
+                        <smartField:SmartField
+                            value="{RecommendedRetailPriceEUR}"
+                        />
+                    </smartForm:GroupElement>
+
+                    <smartForm:GroupElement>
+                        <Label text="{i18n>extimatedCost}" />
+                        <smartField:SmartField value="{CostPriceEstimateEUR}" />
+                    </smartForm:GroupElement>
+                </smartForm:Group>
+            </smartForm:SmartForm>
+        </content>
+    </Page>
+</mvc:View>

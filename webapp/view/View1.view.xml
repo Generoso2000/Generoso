@@ -21,6 +21,16 @@
             <Text text="{i18n>viewSelection}" class="sapUiTinyMarginsEnd"/>
 			<CheckBox text="{i18n>showBooks}" selected="{masterView>/isBooksVisible}" />
             <CheckBox text="{i18n>showInventory}" selected="{masterView>/isInventoryVisible}" />
+            <Label id="comboBoxLabelId" text="{i18n>selectBranch}"></Label>
+            <ComboBox   ariaLabelledBy="comboBoxLabelId" 
+                        selectionChange="onBranchSelection"
+                        items="{path: 'branchSelectionOptions>/list'}" >
+                        <!--Bindo gli items della combobox ad una lista definita sul modello locale-->
+                <core:Item  key="{branchSelectionOptions>key}" text="{branchSelectionOptions>text}"/>
+                        <!--Questo tag struttura i singoli Item che compongono gli "items".
+                            La selezione come 'nomemodello'>'nomecampo' identifica le singole proprietà
+                            che componongono gli elementi della lista-->
+            </ComboBox>
             <Button icon="sap-icon://reset" press="onPressResetViewConfiguration"></Button>
 		</headerContent>
 
@@ -220,7 +230,7 @@
                                 <items>
                                 <!--L'aggregazione Items corrisponde alle istanze degli oggetti di questa tabella, cioè se sopra dico guarda
                                 le colonne sono fatte così, qui dico le righe sono fatte così. La definizione è posizionale, cioè cella1 colonna1 etc. etc. -->
-                                    <ColumnListItem>
+                                    <ColumnListItem id="bookLineItemId" vAlign="Middle" type="Navigation" press="onBookDetail">
                                         <cells>
                                             <Text text="{ISBN}" />
                                             <Text text="{Title}" />
@@ -299,6 +309,7 @@
                             visible="{masterView>/isInventoryVisible}"
                             beforeRebindTable="onBeforeRebindInventory"
                             initiallyVisibleFields="Book/Title"
+                            requestAtLeastFields="BookID"
                         >
       
                             <Table
