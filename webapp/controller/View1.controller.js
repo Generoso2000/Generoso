@@ -59,7 +59,11 @@ sap.ui.define([
              * Un utilizzo classico del metodo onInit è quello di bindare la view a dei modelli locali.
              * Qui ad esempio dichiaro un modello chiamato oModel, composto da un JSON con delle proprietà booleane
              */
-            var oModel = Models.createMasterViewModel();
+            var oModel = new JSONModel({
+                            isBooksVisible: true,
+                            isInventoryVisible: true,
+                            branch : ""
+                        }); 
             
             /**Creo un modello locale compatibile con gli Item di una ComboBox */
             var oBranchesModel = Models.createBranchesModel();

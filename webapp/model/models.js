@@ -42,16 +42,6 @@ function (JSONModel, Device) {
             );
             oModel.setDefaultBindingMode("OneWay");
             return oModel;
-        },
-
-        createMasterViewModel: function(){
-            var oModel = new JSONModel({
-                isBooksVisible: true,
-                isInventoryVisible: true,
-                branch : ""
-            }); 
-            oModel.setDefaultBindingMode("OneWay");
-            return oModel;
         }
 
     };

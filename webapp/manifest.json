@@ -110,6 +110,13 @@
           "target": [
               "TargetBookDetail"
           ]
+        },
+        {
+         "name": "ClientDetail",
+          "pattern": "Client(id={ClientID})",
+          "target": [
+            "TargetClientDetail"
+          ]
         }
       ],
       "targets": {
@@ -120,6 +127,10 @@
         "TargetBookDetail": {
             "id": "BookDetail",
             "name": "BookDetail"
+        },
+        "TargetClientDetail": {
+            "id": "ClientDetail",
+            "name": "ClientDetail"
         }
       }
     },

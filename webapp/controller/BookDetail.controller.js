@@ -119,7 +119,7 @@ sap.ui.define([
              * Quando navigo indietro eseguo operazioni di pulizia
              */
             //unbinding della view
-            this._unbindView()
+            this._unbindView();
             
             //ritorno alla view1
             this.getRouter().navTo("RouteView1");
