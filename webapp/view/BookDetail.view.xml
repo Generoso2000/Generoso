@@ -51,12 +51,11 @@
                     <smartForm:GroupElement>
                         <Label text="{i18n>publicationYearShort}" />
                         <smartField:SmartField
-                            value="{  path: 'PublicationYear',
-                                                            type: 'sap.ui.model.type.Date',
-                                                            formatOptions: {
-                                                                pattern: 'yyyy'
-                                                            }}"
-                        />
+                            value="{    path: 'PublicationYear',
+                                        type: 'sap.ui.model.type.Date',
+                                        formatOptions: {
+                                            pattern: 'yyyy'
+                                        }}"/>
                     </smartForm:GroupElement>
 
                     <smartForm:GroupElement>
