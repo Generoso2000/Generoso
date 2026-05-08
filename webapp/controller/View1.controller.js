@@ -127,6 +127,19 @@ onSelectSupplierID: function () {
 },
 
 
+     onChangeTransactionType: function (oEvent) {
+         var sKey = oEvent.getParameter("selectedItem").getKey();
+         var oModel = this.getView().getModel("masterView");
+         // Aggiorna il modello
+         oModel.setProperty("/TransactionType", sKey);
+         // Gestione visibilità colonne
+         oModel.setProperty("/isClientIDVisible", sKey === "sale");
+         oModel.setProperty("/isSupplierIDVisible", sKey === "purchase");
+         // Ribinda la tabella
+         const oSmartTable = this.byId("TransactionIDSmartTable");
+         oSmartTable.rebindTable();
+        },
+
 
 
         onBeforeRendering() {
@@ -205,6 +218,10 @@ onSelectSupplierID: function () {
                 new sap.ui.model.Filter("TransactionType", "EQ",oModel.getProperty("/TransactionType"))
             )
         },
+        
+
+
+
 
         onPressResetViewConfiguration(oEvent){
             /** Richiama semplcimente il metodo di utility*/
