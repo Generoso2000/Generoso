@@ -36,8 +36,7 @@
 sap.ui.define([
     "sap/ui/core/mvc/Controller",
     "sap/ui/model/json/JSONModel",
-    "bookstore/model/models",
-], (Controller, JSONModel, Models) => {
+], (Controller, JSONModel) => {
     "use strict"; /**questo dice che questo controller lavora in modalità strict
                    * Va necessariamente come prima istruzione.
                    */
@@ -60,14 +59,6 @@ sap.ui.define([
              * Qui ad esempio dichiaro un modello chiamato oModel, composto da un JSON con delle proprietà booleane
              */
             var oModel = new JSONModel({
-                            isBooksVisible: true,
-                            isInventoryVisible: true,
-                            branch : ""
-                        }); 
-            
-            /**Creo un modello locale compatibile con gli Item di una ComboBox */
-            var oBranchesModel = Models.createBranchesModel();
- 
                 isBooksVisible: true,
                 isInventoryVisible: true,
                 branch : "Branch A",
@@ -203,11 +194,10 @@ onSelectSupplierID: function () {
             if (!mBindingParams.sorter) {
                 mBindingParams.sorter = [];
             }
-            
-            if(oModel.getProperty("/branch") !== ""){
-                mBindingParams.filters.push(
-                new sap.ui.model.Filter("Location", "EQ",oModel.getProperty("/branch")));
-            }
+
+            mBindingParams.filters.push(
+                 new sap.ui.model.Filter("Location", "EQ",oModel.getProperty("/branch")));
+
             mBindingParams.sorter.push(oSorter);
         },
 
@@ -236,81 +226,8 @@ onSelectSupplierID: function () {
             
             oMasterView.setProperty("/isBooksVisible", true);
             oMasterView.setProperty("/isInventoryVisible", true);
-            oMasterView.setProperty("/branch", "");
-        },
-
-        onBranchSelection(oEvent){
-            var oMasterView = this.getView().getModel("masterView");
-            /**
-             * L'evento di selezione ha come parametro "selectedItem", che ritorna l'oggetto
-             * selezionato. Come abbiamo visto sopra l'oggetto selezionato è composto da "key" 
-             * e "text". Recupero poi la chiave con il metodo getParameter.
-             * 
-             */
-            var selectedKey =  oEvent.getParameter("selectedItem").getProperty("key");
-
-            /**
-             * Setto il branch selezionato tramite la proprietà branch del modello
-             */
-            oMasterView.setProperty("/branch", selectedKey);
-
-            /**
-             * Recupero l'oggetto tabella tramite il suo id. Il metodo getView() e il 
-             * successivo byId() sono metodi core derivati dalla superclasse
-             * sap.ui.core.mvc.Controller. Per funzionare il metodo byId richiede la
-             * presenza della proprietà id nel componente.
-             */
-            var oInventoryTable = this.getView().byId("inventorySmartTable");
-            
-            /**
-             * Infine richiamo il metodo rebindTable della tabella. Questo metodo
-             * forza il rebind della tabella, quindi rilancia di conseguenza l'evento
-             * beforeTableRebind, in cui come abbiamo visto filtriamo tramite la proprietà
-             * branch del masterView. 
-             */
-            oInventoryTable.rebindTable();
-        },
-
-        onBookDetail(oEvent){
-
-            /**
-             * Recupero il modello dati princiali dell'applicazione
-             */
-            var oDataModel = this.getView().getModel();
-            
-            /**
-             * Recupero il singolo oggetto, cioè l'oggetto del binding specifico 
-             * di questa riga
-             */
-            var obj = oEvent.getSource().getBindingContext().getObject();
-            /**
-             * Il path viene creato tramite il metodo createKey, qui gli viene
-             * passata l'entità a cui voglio navigare "/Books" e un JSON contenente
-             * la sua chiave, che in questo caso è composto dal solo BookID.
-             * In questo modo creo il target della navigazione.
-             */
-            var path = oDataModel.createKey("/Books", {
-                BookID: obj.BookID,
-            });
-            /**
-             * Recupero il router, cioè l'oggetto che si occupa di settare la
-             * navigazione tra pagine.Il router viene inizializzato al lancio
-             * tramite il file component.js
-             */
-            var oRouter = this.getOwnerComponent().getRouter();
-            /**
-             * Tramite il metodo navTo del router navigo ad uno dei Target
-             * definiti nel manifest, nel caso BookDetail. Anche qui devo 
-             * specificare i parametri definiti. Nel manifest ho definito 
-             * il path di navigazione come Book{BookID}, si aspetta quindi un solo
-             * parametro BookID. Qui non sto passando il valore di BookID, ma il
-             * path di BookID, cioè la parte successiva dell'url creato 
-             * sopra.
-             */
-            oRouter.navTo("BookDetail", {
-                BookID: path.substring("/Books".length)
-            });
         }
+
 
     });
 });
